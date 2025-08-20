@@ -1,0 +1,13 @@
+body {
+    margin: 0;
+}
+
+/* For browsers like Chrome, Safari, and newer versions of Edge */
+body::-webkit-scrollbar {
+  display: none;
+}
+
+/* For browsers like Firefox */
+html {
+  scrollbar-width: none;
+}

@@ -1,0 +1,47 @@
+.featured {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  background-color: #D44C0C;
+  height: 100vh;
+  margin: 0;
+  position: relative; /* Crucial for positioning the pseudo-element */
+  z-index: -1; /* Ensures the content is on top of the wave */
+  overflow: hidden; /* Hides parts of the pseudo-element that extend beyond the container */
+}
+
+.featured::after {
+  content: "";
+  position: absolute;
+  bottom: -30px; /* Adjust this value to control the height of the wave */
+  left: -200px; /* Move the pseudo-element to the left to create a full curve */
+  right: -200px; /* Move to the right as well */
+  height: 100px;
+  background-color: #f0f0f0; /* Color of the wave */
+  border-radius: 40% 50% 0 0; /* Creates the top-rounded shape */
+  z-index: -1; /* Pushes the wave behind the content */
+}
+
+.featured_image img {
+  width: 500px;
+  display: none;
+}
+
+.featured_text {
+  font-size: 2.5rem;
+  font-family: poppins;
+}
+
+.featured_text h1 {
+  font-weight: 800;
+  color: #fff;
+  line-height: 6rem;
+}
+
+.featured_text h6 {
+  font-weight: 400;
+  color: #fff;
+  width: auto;
+  font-family: inter;
+  text-transform: lowercase;
+}

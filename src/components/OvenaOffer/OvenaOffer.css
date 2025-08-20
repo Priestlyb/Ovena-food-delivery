@@ -1,0 +1,68 @@
+.OvenaOffer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: #f0f0f0;
+  height: 100vh;
+}
+
+.OvenaOffer__containerone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.OvenaOffer__containerone h2 {
+  margin-bottom: 0;
+  padding: 0;
+  font-size: 5rem;
+  font-family: poppins;
+  text-transform: uppercase;
+}
+
+.OvenaOffer__containerone p {
+  font-size: 1.2rem;
+  font-family: inter;
+  margin-top: 10px;
+  color: #333;
+  line-height: 1.5;
+}
+
+.OvenaOffer__containertwo {
+  display: flex;
+  gap: 75px;
+  flex-direction: row;
+  align-items: center;
+}
+
+.OvenaOffer__containertwo h2 {
+  margin-bottom: 0;
+  padding: 0;
+  font-size: 1.5rem;
+  font-family: poppins;
+  text-transform: uppercase;
+}
+
+.OvenaOffer__containertwo p {
+  font-size: 1rem;
+  font-family: inter;
+  margin-top: 10px;
+  color: #333;
+  line-height: 1.5;
+}
+
+.Ovena_offer {
+  padding: 25px;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  line-height: 25px;
+}
+
+.Ovena_offer_img {
+  width: 100px;
+}
