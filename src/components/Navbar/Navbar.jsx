@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import logo from '../../assets/logo.svg'; // Adjust the path as necessary
+import logo from '../../assets/Logo.svg'; // Adjust the path as necessary
 import GooglePlay from '../../assets/google-play.png'; // Adjust the path as necessary
 import AppleStore from '../../assets/apple-store.png'; // Adjust the path as necessary
 import './Navbar.css';
