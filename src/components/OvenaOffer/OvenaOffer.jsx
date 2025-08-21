@@ -2,6 +2,7 @@ import 'react'
 import "./OvenaOffer.css"
 import Restuarant from "../../assets/Restuarant.png"
 import DeliveredGroceries from "../../assets/delivered-groceries.png"
+import FastDelievery from "../../assets/fast_delievery.svg"
 
 function OvenaOffer() {
   return (
@@ -12,7 +13,7 @@ function OvenaOffer() {
       </div>
       <div className='OvenaOffer__containertwo'>
         <div className='Ovena_offer'>
-          <img className='Ovena_offer_img' src={Restuarant} alt='resturant' />
+          <img className='Ovena_offer_img' src={FastDelievery} alt='resturant' />
           <h2>Speed up your life</h2>
           <p>we'll get it there fast, so you can get back to what matters most.</p>
         </div>
