@@ -1,8 +1,8 @@
 import 'react'
 import "./OvenaOffer.css"
-import Restuarant from "../../assets/Restuarant.png"
+import Restuarant from "../../assets/Restuarant.svg"
 import DeliveredGroceries from "../../assets/delivered-groceries.png"
-import FastDelievery from "../../assets/fast_delievery.svg"
+import FastDelievery from "../../assets/FastDelievery.svg"
 
 function OvenaOffer() {
   return (

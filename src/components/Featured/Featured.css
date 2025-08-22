@@ -5,21 +5,21 @@
   background-color: #D44C0C;
   height: 100vh;
   margin: 0;
-  position: relative; /* Crucial for positioning the pseudo-element */
-  z-index: -1; /* Ensures the content is on top of the wave */
-  overflow: hidden; /* Hides parts of the pseudo-element that extend beyond the container */
+  position: relative; 
+  z-index: -1; 
+  overflow: hidden; 
 }
 
 .featured::after {
   content: "";
   position: absolute;
-  bottom: -30px; /* Adjust this value to control the height of the wave */
-  left: -200px; /* Move the pseudo-element to the left to create a full curve */
-  right: -200px; /* Move to the right as well */
+  bottom: -30px; 
+  left: -200px; 
+  right: -200px; 
   height: 100px;
-  background-color: #f0f0f0; /* Color of the wave */
-  border-radius: 40% 50% 0 0; /* Creates the top-rounded shape */
-  z-index: -1; /* Pushes the wave behind the content */
+  background-color: #ffffff; 
+  border-radius: 40% 50% 0 0; 
+  z-index: -1; 
 }
 
 .featured_image img {

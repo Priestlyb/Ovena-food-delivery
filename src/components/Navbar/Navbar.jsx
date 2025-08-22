@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import logo from '../../assets/Logo.svg'; // Adjust the path as necessary
-import GooglePlay from '../../assets/google-play.png'; // Adjust the path as necessary
-import AppleStore from '../../assets/apple-store.png'; // Adjust the path as necessary
+import logo from '../../assets/Logo.svg';
+import GooglePlay from '../../assets/google-play.png';
+import AppleStore from '../../assets/apple-store.png';
 import './Navbar.css';
 
 const Navbar = () => {
@@ -31,7 +31,7 @@ const Navbar = () => {
                         <img src={GooglePlay} alt="Logo" className="GooglePlay-logo" /> Google Play
                     </a></li>
                     <li className="nav-item"><a href="#" className="nav-link active">
-                        <img src={AppleStore} alt="Logo" className="GooglePlay-logo" /> Apple Store
+                        <img src={AppleStore} alt="Logo" className="GooglePlay-logo" /> App Store
                     </a></li>
                 </ul>
             </div>

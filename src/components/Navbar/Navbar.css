@@ -23,8 +23,8 @@
 }
 
 .navbar-brand img {
-    height: 50px; /* Adjust as needed */
-    width: auto; /* Maintain aspect ratio */
+    height: 30px; 
+    width: auto; 
 }
 
 .navbar-nav {
@@ -35,15 +35,16 @@
 }
 
 .nav-item {
+    font-family: poppins;
     margin-left: 1.5rem;
-    font-weight: bolder;
     background-color: #000;
     padding: 10px 20px;
     border-radius: 50px;
+    font-weight: 600;
 }
 
 .GooglePlay-logo {
-    width: 14px;
+    width: 12px;
 }
 
 .nav-link {
@@ -61,7 +62,7 @@
 }
 
 .navbar-toggler {
-    display: none; /* Hidden on desktop */
+    display: none; 
     background: none;
     border: none;
     cursor: pointer;
@@ -72,18 +73,18 @@
 .navbar-toggler-icon {
     width: 20px;
     height: 3px;
-    background-color: var(--light-color); /* Add a color so it's visible */
-    display: block; /* Ensure it's treated as a block element */
+    background-color: var(--light-color);
+    display: block;
     position: relative;
     transition: transform 0.3s ease-in-out;
 }
 
 .navbar-toggler-icon::before,
 .navbar-toggler-icon::after {
-    content: ''; /* This is critical for pseudo-elements to render */
+    content: ''; 
     width: 20px;
     height: 3px;
-    background-color: var(--light-color); /* Ensure they have a color */
+    background-color: var(--light-color); 
     position: absolute;
     left: 0;
     transition: transform 0.3s ease-in-out, top 0.3s ease-in-out;
@@ -97,14 +98,14 @@
     top: 6px;
 }
 
-/* Mobile-first styling for the menu */
+
 @media (max-width: 768px) {
     .navbar {
         flex-wrap: wrap;
     }
 
     .navbar-toggler {
-        display: block; /* Shown on mobile */
+        display: block; 
     }
 
     .navbar-menu {
@@ -115,7 +116,7 @@
     }
 
     .navbar-menu.is-open {
-        max-height: 200px; /* Adjust as needed to accommodate content */
+        max-height: 200px;
     }
 
     .navbar-nav {

@@ -1,0 +1,116 @@
+.job_promo {
+    margin: 50px 0;
+    position: relative;
+}
+.job_promo_overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.job_promo_heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  position: relative;
+  color: white;
+  padding: 20px;
+  background-image: url(../../assets/OverLayImg.jpg);
+  z-index: -1;
+}
+
+.job_promo_heading_text {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.job_promo_heading_text h2 {
+  font-size: 2em;
+  color: aliceblue;
+  font-family: poppins;
+}
+
+.job_promo_heading_text h1 {
+  font-size: 1.5em;
+  font-family: poppins;
+}
+
+.job_promo_heading_text p {
+  font-size: 1.2em;
+  color: #ddd;
+  font-family: inter;
+}
+
+.job_promo_heading_text a {
+  margin-top: 15px;
+  background-color: #d44c0c;
+  border-radius: 25px;
+  color: #fff;
+  padding: 15px;
+  font-family: poppins;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.job_promo_contents {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  z-index: -1;
+}
+
+.job_promo_content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.job_promo_content_image img {
+  max-width: 500px;
+  border-radius: 8px;
+}
+
+.job_promo_content_text {
+  flex: 1;
+  gap: 100px;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.job_promo_content_text h4 {
+  font-size: 2rem;
+  font-family: poppins;
+  text-transform: capitalize;
+}
+
+.job_promo_content_text p {
+  font-size: 1.2rem;
+  color: #555;
+  font-family: inter;
+}
+
+.job_promo_content_text a {
+  margin-top: 15px;
+  background-color: #d44c0c;
+  border-radius: 25xp;
+  color: #fff;
+  padding: 15px;
+  font-family: poppins;
+  font-weight: 600;
+  text-decoration: none;
+}
