@@ -1,5 +1,5 @@
 import 'react';
-import "./StatsSection.css";
+import "./CountUpStat.css";
 import CountUpStat from './CountUpStat.js';
 import roughEdgeSVG from '../../assets/rough-edge.svg';
 

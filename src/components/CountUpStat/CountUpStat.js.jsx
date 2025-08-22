@@ -1,6 +1,6 @@
 // src/components/CountUpStat.js
 import 'react';
-import "./CountUpStat.css"; 
+import "./CountUpStat.css";
 import CountUp from 'react-countup';
 import { useInView } from 'react-intersection-observer';
 
