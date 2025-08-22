@@ -10,8 +10,8 @@ function Featured() {
         <img src={redChefonachair} alt='redChefonachair' />
       </div>
       <div className='featured_text'>
-        <h1>Food and More,<br /> Delivered</h1>
-        <h6>First-time customers get free delivery.</h6>
+        <h1>Food and More?<br /> Delivered!</h1>
+        <h5>First-time customers get free delivery.</h5>
       </div>
     </div>
     </>

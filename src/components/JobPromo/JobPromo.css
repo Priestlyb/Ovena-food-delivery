@@ -118,13 +118,30 @@
 @media (max-width: 768px) {
   .job_promo_content {
     flex-direction: column;
+    margin-top: 50px;
+    background-color: #d44c0c;
+    color: white;
   }
 
-  .job_promo_content_image {
+  .job_promo_content_image img {
     order: 2;
+    width: 250px;
   }
 
   .job_promo_content_text {
     order: 1;
+    padding: 24px;
+  }
+
+  .job_promo_content_text p {
+    color: #fff;
+    padding-bottom: 25px;
+  }
+
+  .job_promo_content_text a {
+    margin-top: 25px;
+    font-size: 1.5rem;
+    background-color: #fff;
+    color: black;
   }
 }

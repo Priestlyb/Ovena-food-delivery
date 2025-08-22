@@ -38,10 +38,31 @@
   line-height: 6rem;
 }
 
-.featured_text h6 {
-  font-weight: 400;
+.featured_text h5 {
+  font-weight: 500;
   color: #fff;
   width: auto;
   font-family: inter;
   text-transform: lowercase;
+}
+
+@media (max-width: 768px) {
+  .featured {
+    flex-direction: column;
+    height: 50vh;
+    padding: 20px;
+  }
+
+  .featured_text {
+    text-align: center;
+  }
+
+  .featured_text h1 {
+    font-size: 2.5rem;
+    line-height: 4rem;
+  }
+
+  .featured_text h5 {
+    font-size: 1.5rem;
+  }
 }

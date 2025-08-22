@@ -7,10 +7,10 @@ import appPhoto from '../../assets/appPhoto.svg';
 function WorkWithUs() {
   return (
     <div className="work_with_us">
-      <div className='work_with_us_item'>
+      <div className='work_with_us_item first_child'>
         <img src={DeliveryMan} alt="DeliveryMan" />
         <h2>Ride and earn</h2>
-        <p>Deliver with Ovena for the freedom to be your own boss and competitive earnings on your schedule.</p>
+        <p>Deliver with Ovena for the freedom to be your boss and competitive earnings on your schedule.</p>
       </div>
       <div className='work_with_us_item'>
         <img src={CoffeeStore} alt="DeliveryMan" />

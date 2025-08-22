@@ -33,6 +33,26 @@
 
 @media (max-width: 768px) {
   .work_with_us {
+    margin: 20px 0;
     overflow-y: hidden;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+
+  .work_with_us::-webkit-scrollbar {
+    display: none;
+  }
+
+  .work_with_us_item {
+    max-width: 200px;
+    align-items: flex-start;
+  }
+
+  .work_with_us_item:first-child {
+    margin-left: 50px;
+  }
+
+  .work_with_us_item:last-child {
+    margin-right: 50px;
   }
 }
