@@ -20,7 +20,7 @@ function OvenaOffer() {
         <div className='Ovena_offer'>
           <img className='Ovena_offer_img' src={Restuarant} alt='resturant' />
           <h2>Discover Our City's Culinary Gems</h2>
-          <p>Indulge in a culinary journey through our city's top restaurants, where every bite tells a story. From innovative fine dining to cozy neighborhood gems, discover your next favorite meal.</p>
+          <p>With over 1,000 menus online, finding your next favorite meal is simple. Browse a vast selection of cuisines and local restaurants to discover the perfect dish today.</p>
         </div>
         <div className='Ovena_offer'>
           <img className='Ovena_offer_img' src={DeliveredGroceries} alt='resturant' />

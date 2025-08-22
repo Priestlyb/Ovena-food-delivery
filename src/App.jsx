@@ -7,6 +7,7 @@ import Footer from './components/Footer/Footer'
 import ProductPromo from './components/ProductPromo/ProductPromo'
 import JobPromo from './components/JobPromo/JobPromo'
 import WorkWithUs from './components/WorkWithUs/WorkWithUs'
+import StatsSection from './components/CountUpStat/StatsSection'
 
 function App() {
 
@@ -14,10 +15,11 @@ function App() {
     <>
     <Navbar />
     <Featured />
+    <OvenaOffer />
+    <StatsSection />
+    <JobPromo />
     <WorkWithUs />
     <ProductPromo />
-    <OvenaOffer />
-    <JobPromo />
     <Footer />
     </>
   )
