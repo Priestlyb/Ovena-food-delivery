@@ -114,3 +114,17 @@
   font-weight: 600;
   text-decoration: none;
 }
+
+@media (max-width: 768px) {
+  .job_promo_content {
+    flex-direction: column;
+  }
+
+  .job_promo_content_image {
+    order: 2;
+  }
+
+  .job_promo_content_text {
+    order: 1;
+  }
+}

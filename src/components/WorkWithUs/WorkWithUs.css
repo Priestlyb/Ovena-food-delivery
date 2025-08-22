@@ -1,32 +1,38 @@
 .work_with_us {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    margin: 20px;
-    gap: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 20px;
+  gap: 100px;
 }
 
 .work_with_us_item {
-    max-width: 250px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+  max-width: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .work_with_us img {
-    width: 150px;
-    height: 150px;
+  width: 150px;
+  height: 150px;
 }
 
 .work_with_us h2 {
-    font-size: 24px;
-    margin: 10px 0;
-    font-family: poppins;
+  font-size: 24px;
+  margin: 10px 0;
+  font-family: poppins;
 }
 
 .work_with_us p {
-    font-size: 16px;
-    color: #666;
-    font-family: inter;
+  font-size: 16px;
+  color: #666;
+  font-family: inter;
+}
+
+@media (max-width: 768px) {
+  .work_with_us {
+    overflow-y: hidden;
+  }
 }

@@ -68,3 +68,16 @@
     color: #888;
     margin-top: 20px;
 }
+
+
+@media (max-width: 768px) {
+  .Footer__content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .content_link {
+    flex-direction: column;
+    align-items: center;
+  }
+}

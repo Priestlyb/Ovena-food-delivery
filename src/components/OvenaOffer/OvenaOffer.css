@@ -66,3 +66,19 @@
 .Ovena_offer_img {
   width: 100px;
 }
+
+@media (max-width: 768px) {
+  .Ovena_offer {
+    padding: 15px;
+    max-width: 100%;
+  }
+
+  .Ovena_offer_img {
+    width: 80px;
+  }
+
+  .OvenaOffer__containertwo {
+    display: block;
+    overflow-y: hidden;
+  }
+}
