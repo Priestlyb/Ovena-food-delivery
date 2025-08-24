@@ -8,6 +8,7 @@ import JobPromo from './components/JobPromo/JobPromo'
 import WorkWithUs from './components/WorkWithUs/WorkWithUs'
 import StatsSection from './components/CountUpStat/StatsSection'
 import WhatWeDeliver from './components/WhatWeDeliver/WhatWeDeliver'
+import BottomToTop from './components/BottomToTop/BottomToTop'
 
 function App() {
 
@@ -20,6 +21,7 @@ function App() {
     <JobPromo />
     <WorkWithUs />
     <ProductPromo />
+    <BottomToTop />
     <Footer />
     </>
   )

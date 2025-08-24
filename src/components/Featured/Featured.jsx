@@ -5,7 +5,7 @@ import Rider from '../../assets/Rider.svg'
 function Featured() {
   return (
     <>
-    <div className="featured">
+    <div className="featured" id='featured'>
       <div className='featured_text'>
         <h1>Hungry? <br /> Get Food, Grocerise <br /> & More Delivered <br /> Fast.</h1>
         <h5>First-time customers get free delivery.</h5>
