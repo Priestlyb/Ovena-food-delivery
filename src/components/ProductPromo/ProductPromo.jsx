@@ -2,7 +2,7 @@ import 'react'
 import "./ProductPromo.css"
 import DogSupplies from "../../assets/dog_supplies.jpeg"
 import BeautyAndEssentials from "../../assets/BeautyAndEssentials.jpg"
-import MIniBar from "../../assets/MiniBar.jpg"
+import MiniBar from "../../assets/MiniBar.svg"
 
 function ProductPromo() {
   return (
@@ -25,14 +25,14 @@ function ProductPromo() {
             <a href="" className='product-promo__link'>Shop beauty</a>
         </div>
         <div>
-            <img src={MIniBar} alt="product-img" />
+            <img src={MiniBar} alt="product-img" />
             <h2>Restock the minibar</h2>
             <p>Hosting a get-together or need or need a special cocktail ingredient? Get liquor, beer, mixers, champagne and wine delivered fast.</p>
             <a href="" className='product-promo__link'>Shop Alcohol</a>
             <p>*Must be 21+. Enjoy responsibly.</p>
         </div>
         <div>
-            <img src={MIniBar} alt="product-img" />
+            <img src={MiniBar} alt="product-img" />
             <h2>Flowers for any occasion</h2>
             <p>Shop hand-picked and thoughtfully-arranged blooms from florists near you.</p>
             <a href="" className='product-promo__link'>Send Flowers</a>
