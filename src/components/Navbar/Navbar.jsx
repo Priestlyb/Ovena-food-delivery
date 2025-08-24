@@ -27,10 +27,16 @@ const Navbar = () => {
             </button>
             <div className={`navbar-menu ${isOpen ? 'is-open' : ''}`} id="navbar-menu">
                 <ul className="navbar-nav">
-                    <li className="nav-item"><a href="#" className="nav-link active">
+                    <li className="nav-item"><a href="#" className="nav-link active">Home
+                    </a></li>
+                    <li className="nav-item"><a href="#" className="nav-link active">Restaurants
+                    </a></li>
+                    <li className="nav-item"><a href="#" className="nav-link active"> Order Now
+                    </a></li>
+                    <li className="nav-icon"><a href="#" className="nav-link active">
                         <img src={GooglePlay} alt="Logo" className="GooglePlay-logo" /> Google Play
                     </a></li>
-                    <li className="nav-item"><a href="#" className="nav-link active">
+                    <li className="nav-icon"><a href="#" className="nav-link active">
                         <img src={AppleStore} alt="Logo" className="GooglePlay-logo" /> App Store
                     </a></li>
                 </ul>

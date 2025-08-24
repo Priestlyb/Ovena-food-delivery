@@ -1,0 +1,130 @@
+.whatWeDeliver_item img, .SimpleFastReliable img {
+  width: 100px;
+}
+
+.WhyOvena_section {
+  width: 100%;
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.whatWeDeliver_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.whatWeDeliver {
+  margin: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  font-family: poppins;
+}
+
+.whatWeDeliver_items {
+  display: flex;
+  gap: 100px;
+  align-items: center;
+  margin: 20px;
+}
+
+.whatWeDeliver_item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  max-width: 200px;
+}
+
+h2,
+h3 {
+  font-family: poppins;
+}
+
+p {
+  font-family: inter;
+}
+
+.SimpleFastReliable {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.SimpleFastReliable_container {
+  display: flex;
+  gap: 20px;
+}
+
+.WhyOvena_container span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.whyOvena_image {
+  width: 25px;
+}
+
+.promo_section {
+  color: #fff;
+  padding: 50px;
+  background: #EC5E01;
+  border-radius: 20px;
+}
+
+.promo_section span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.promo_image {
+    width: 200px;
+}
+
+.promo_section a {
+  background-color: #fff;
+  color: #000;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-family: poppins;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .whatWeDeliver_items {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+  }
+
+  .SimpleFastReliable_section {
+    margin: 25px;
+  }
+
+  .SimpleFastReliable_container {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+  }
+
+  .WhyOvena_section {
+    flex-direction: column-reverse;
+    gap: 25px;
+  }
+
+  .promo_image {
+    width: 100px;
+  }
+
+  .promo_section a {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+}

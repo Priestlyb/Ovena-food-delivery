@@ -2,7 +2,7 @@ import 'react'
 import "./WorkWithUs.css"
 import DeliveryMan from '../../assets/DeliveryMan.svg';
 import CoffeeStore from '../../assets/CoffeeStore.svg';
-import appPhoto from '../../assets/appPhoto.svg';
+import FoodDelivery from '../../assets/FoodDelivery.png';
 
 function WorkWithUs() {
   return (
@@ -18,7 +18,7 @@ function WorkWithUs() {
         <p>Grow your business and gain new customers—your first 30 days are commission-free.</p>
       </div>
       <div className='work_with_us_item'>
-        <img src={appPhoto} alt="DeliveryMan" />
+        <img src={FoodDelivery} alt="FoodDelivery" />
         <h2>Delicious, delivered effortlessly</h2>
         <p>Looking for a new challenge? If you're an ambitious and collaborative team player, we'd love to hear from you!</p>
       </div>

@@ -12,9 +12,10 @@
   display: flex;
   margin-bottom: 0;
   justify-content: space-evenly;
-  background-color: #d44c0c;
+  background: linear-gradient(white, #EC5E01 7%);
   position: relative; 
   padding: 50px 0;
+  z-index: -1;
 }
 
 .StatsSection::before {
@@ -25,7 +26,7 @@
   width: 100%;
   height: 50px;
   background: transparent;
-  transform: skewY(-2deg);
+  transform: skewY(0deg);
   transform-origin: top left;
   background-color: white;
   z-index: 1;

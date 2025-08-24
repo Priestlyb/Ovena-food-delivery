@@ -7,16 +7,6 @@ function JobPromo() {
   return (
     <div className='job_promo'>
 
-      <div className='job_promo_heading'>
-        <div className='job_promo_overlay'></div>
-        <div className='job_promo_heading_text'>
-          <h2>Get grocery and convenience store essentials</h2>
-          <h1>Grocery delivery, exactly how you want it.</h1>
-          <p>Shop from home and fill your cart with fresh produce, frozen entrees, deli delights and more.</p>
-          <a>Shop Groceries</a>
-        </div>
-      </div>
-
       <div className='job_promo_contents'>
 
         <div className='job_promo_content'>
@@ -41,6 +31,16 @@ function JobPromo() {
           </div>
         </div>
 
+      </div>
+      
+      <div className='job_promo_heading'>
+        <div className='job_promo_overlay'></div>
+        <div className='job_promo_heading_text'>
+          <h2>Get grocery and convenience store essentials</h2>
+          <h1>Grocery delivery, exactly how you want it.</h1>
+          <p>Shop from home and fill your cart with fresh produce, frozen entrees, deli delights and more.</p>
+          <a>Shop Groceries</a>
+        </div>
       </div>
     </div>
   )
