@@ -62,6 +62,20 @@ p {
   gap: 20px;
 }
 
+.SimpleFastReliable_section {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  align-items: center;
+  justify-content: center;
+}
+
+.SimpleFastReliable_sectionHeading {
+  width: 100%;
+  padding: 10px;
+  text-align: left;
+}
+
 .WhyOvena_container span {
   display: flex;
   align-items: center;

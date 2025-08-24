@@ -40,7 +40,7 @@
 
           <div className='SimpleFastReliable_section'>
 
-            <h2>Simple, Fast, Reliable.</h2>
+            <h2 className='SimpleFastReliable_sectionHeading'>Simple, Fast, Reliable.</h2>
 
             <div className='SimpleFastReliable_container'>
 

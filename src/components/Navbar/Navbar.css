@@ -1,5 +1,5 @@
 :root {
-    --primary-color: #000000;
+    --primary-color: #e79e0a;
     --dark-color: #d44c0c;
     --light-color: #fff;
 }
@@ -45,7 +45,7 @@
 
 .nav-icon {
     font-family: poppins;
-    background-color: #000;
+    background-color: #1d1d1d;
     padding: 10px 20px;
     border-radius: 50px;
     font-weight: 600;
@@ -65,7 +65,7 @@
     gap: 10px;
 }
 
-.nav-link:hover {
+.nav-link:hover, .nav-link:active {
     color: var(--primary-color);
 }
 

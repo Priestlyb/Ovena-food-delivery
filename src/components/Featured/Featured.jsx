@@ -1,6 +1,6 @@
 import 'react'
 import './Featured.css'
-import redChefonachair from '../../assets/Rider.png'
+import Rider from '../../assets/Rider.svg'
 
 function Featured() {
   return (
@@ -15,7 +15,7 @@ function Featured() {
         </div>
       </div>
       <div className='featured_image'>
-        <img src={redChefonachair} alt='redChefonachair' />
+        <img src={Rider} alt='redChefonachair' />
       </div>
     </div>
     </>

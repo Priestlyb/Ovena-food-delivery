@@ -33,10 +33,10 @@ const Navbar = () => {
                     </a></li>
                     <li className="nav-item"><a href="#" className="nav-link active"> Order Now
                     </a></li>
-                    <li className="nav-icon"><a href="#" className="nav-link active">
+                    <li className="nav-icon"><a href="https://one.exnesstrack.org/a/wkhqiqviry" target='blank' className="nav-link active">
                         <img src={GooglePlay} alt="Logo" className="GooglePlay-logo" /> Google Play
                     </a></li>
-                    <li className="nav-icon"><a href="#" className="nav-link active">
+                    <li className="nav-icon"><a href="https://one.exnesstrack.org/a/wkhqiqviry" target='blank' className="nav-link active">
                         <img src={AppleStore} alt="Logo" className="GooglePlay-logo" /> App Store
                     </a></li>
                 </ul>

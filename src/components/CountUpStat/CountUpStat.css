@@ -10,11 +10,10 @@
 
 .StatsSection {
   display: flex;
-  margin-bottom: 0;
   justify-content: space-evenly;
-  background: linear-gradient(white, #EC5E01 7%);
-  position: relative; 
-  padding: 50px 0;
+  background: linear-gradient(white, #d44c0c 7%);
+  position: relative;
+  padding: 100px;
   z-index: -1;
 }
 
