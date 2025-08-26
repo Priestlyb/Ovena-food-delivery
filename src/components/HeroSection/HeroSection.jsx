@@ -1,7 +1,7 @@
 import React from "react";
 import "./HeroSection.css";
 import logo from '../../assets/Light_Color_Logo.svg';
-import Spaghetti from '../../assets/spaghetti.png';
+import Spaghetti from '../../assets/spaghetti.svg';
 import Pizza from '../../assets/Pizza.png';
 import HandWithRice from '../../assets/HandWithRice.svg';
 import Groceries from '../../assets/Groceries.png';
