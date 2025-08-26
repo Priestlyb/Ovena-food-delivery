@@ -169,6 +169,12 @@
 }
 
 @media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 1.8rem;
+    margin: 0 10px;
+    margin-top: 120px;
+  }
+  
   .HeroSection_navbar {
     display: flex;
     justify-content: space-between;
