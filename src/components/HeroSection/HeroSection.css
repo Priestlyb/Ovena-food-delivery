@@ -36,6 +36,10 @@
   margin-right: 5px;
 }
 
+.LogoPizza img {
+  opacity: 0%;
+}
+
 .auth-buttons {
   width: 100%;
   display: flex;
@@ -140,10 +144,9 @@
 }
 
 .food-img.top {
+  width: 100%;
   top: -10px;
   left: -10px;
-  border-radius: 200px;
-  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
 }
 
 .food-img.left {
@@ -174,11 +177,10 @@
     margin: 0 10px;
     margin-top: 120px;
   }
-  
+
   .HeroSection_navbar {
     display: flex;
     justify-content: space-between;
-    
   }
 
   .LogoPizza {
@@ -190,7 +192,7 @@
   }
 
   .food-img {
-    width: 50%;
+    width: 100%;
     position: relative;
     bottom: 0;
     right: 0;
@@ -200,21 +202,22 @@
 
   .food-img.top {
     position: absolute;
-    top: 70px;
+    top: 50px;
     left: 0px;
   }
 
   .food-img.left {
     width: 450px;
-    bottom: -70px;
+    bottom: -100px;
     left: 0px;
-    z-index: 1;
+    z-index: 10;
   }
 
   .food-img.right {
+    width: 50%;
     position: absolute;
-    bottom: 175px;
-    right: 0px;
+    bottom: 200px;
+    right: 100px;
     z-index: 1;
     border-radius: 200px;
     box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
