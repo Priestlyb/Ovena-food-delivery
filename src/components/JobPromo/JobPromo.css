@@ -1,6 +1,5 @@
 .job_promo {
   margin-bottom: 50px;
-  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -85,6 +84,7 @@
   gap: 20px;
   padding: 20px;
   z-index: -1;
+  background-color: #f9f9f9;
 }
 
 .job_promo_content {
@@ -139,7 +139,7 @@
   .job_promo_title {
     width: 90%;
     margin: 0;
-    font-size: 1.5rem;
+    font-size: 1.4rem;
     padding: 15px;
     color: #fff;
     background-color: #d44c0c;
@@ -149,20 +149,25 @@
 
   .job_promo_content {
     padding: 0px;
-    flex-direction: column;
+    flex-direction: column-reverse;
   }
 
   .job_promo_content_image {
     order: 2;
-    width: 300px;
+    width: 350px;
+    margin-top: 30px;
+  }
+
+  .job_promo_content_text h4 {
+    margin-bottom: 0;
   }
 
   .job_promo_content_text {
-    order: 1;
-    padding: 24px;
+    padding: 0;
+    margin: 0;
   }
 
   .job_promo_content_text a {
-    font-size: 1.5rem;
+  font-size: 1.1em;
   }
 }
