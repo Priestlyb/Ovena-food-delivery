@@ -1,0 +1,220 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  background-color: #d44c0c;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+  margin-bottom: 50px;
+}
+
+.HeroSection_navbar {
+  margin-top: 25px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-items: center;
+  align-items: center;
+  font-family: poppins;
+}
+
+.Ovena_Toplogo {
+  color: #feebd6;
+  display: flex;
+  align-items: center;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.Ovena_Toplogo img,
+.LogoPizza img {
+  height: 40px;
+  margin-right: 5px;
+}
+
+.auth-buttons {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 25px;
+}
+
+.auth-buttons button {
+  margin-left: 10px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.signin {
+  background: #fff;
+  color: #d44c0c;
+}
+
+.signup {
+  background: #1b5e20;
+  color: #fff;
+  border: 2px solid #fff;
+}
+
+.hero-content {
+  margin-top: 100px;
+  text-align: center;
+}
+
+.hero-content h1 {
+  position: relative;
+  z-index: 1;
+  font-size: 2.5rem;
+  font-weight: 900;
+  margin-bottom: 20px;
+  font-family: poppins;
+  text-transform: uppercase;
+}
+
+.search-box {
+  display: flex;
+  margin: 0 auto;
+  width: 400px;
+  max-width: 90%;
+  background: #fff;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 1;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-btn {
+  aspect-ratio: 1/1;
+  background: #d44c0c;
+  color: #fff;
+  border: none;
+  margin: 3px;
+  padding: 12px 18px;
+  font-size: 20px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.location-box {
+  margin-top: 20px;
+  background: #fff;
+  color: #000;
+  padding: 15px;
+  border-radius: 10px;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.location-box h3 {
+  margin: 0;
+}
+
+.location-box span {
+  font-size: 14px;
+  color: gray;
+}
+
+/* Food images positioned like in DoorDash */
+.food-img {
+  position: absolute;
+  width: 275px;
+  border-radius: 15px;
+}
+
+.food-img.top {
+  top: -10px;
+  left: -10px;
+  border-radius: 200px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.food-img.left {
+  width: 450px;
+  bottom: 0px;
+  left: -20px;
+  z-index: 1;
+}
+
+.food-img.right {
+  bottom: -50px;
+  right: -50px;
+  z-index: 1;
+  border-radius: 200px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.food-img.chips {
+  width: 100%;
+  left: 0px;
+  bottom: -300px;
+  opacity: 60%;
+}
+
+@media (max-width: 768px) {
+  .HeroSection_navbar {
+    display: flex;
+    justify-content: space-between;
+    
+  }
+
+  .LogoPizza {
+    display: none;
+  }
+
+  .Ovena_Toplogo {
+    padding-left: 15px;
+  }
+
+  .food-img {
+    width: 50%;
+    position: relative;
+    bottom: 0;
+    right: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .food-img.top {
+    position: absolute;
+    top: 70px;
+    left: 0px;
+  }
+
+  .food-img.left {
+    width: 450px;
+    bottom: -70px;
+    left: 0px;
+    z-index: 1;
+  }
+
+  .food-img.right {
+    position: absolute;
+    bottom: 175px;
+    right: 0px;
+    z-index: 1;
+    border-radius: 200px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+  }
+
+  .food-img.chips {
+    display: none;
+  }
+}

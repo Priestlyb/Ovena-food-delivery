@@ -4,10 +4,9 @@ import Rider from '../../assets/Rider.svg'
 
 function Featured() {
   return (
-    <>
     <div className="featured" id='featured'>
       <div className='featured_text'>
-        <h1>Hungry? <br /> Get Food, Grocerise <br /> & More Delivered <br /> Fast.</h1>
+        <h1>Hungry? <br /> Get Food, Groceries <br /> & More Delivered <br /> Fast.</h1>
         <h5>First-time customers get free delivery.</h5>
         <div className='featured_text_links'>
           <a className="featured_text_link" href="">Order Now!</a>
@@ -18,7 +17,6 @@ function Featured() {
         <img src={Rider} alt='redChefonachair' />
       </div>
     </div>
-    </>
   )
 }
 

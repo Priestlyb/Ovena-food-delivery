@@ -10,10 +10,26 @@
     align-items: center;
     padding: 1rem 3rem;
     background-color: var(--dark-color);
-    position: sticky;
+    position: fixed; /* keep it always at top */
     top: 0;
+    left: 0;
+    right: 0;
     font-family: poppins;
     font-weight: 200;
+    z-index: 999;
+    transform: translateY(-100%);
+    opacity: 0;
+    transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.navbar.visible {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.navbar.hidden {
+    transform: translateY(-100%);
+    opacity: 0;
 }
 
 .navbar-brand {
@@ -37,7 +53,7 @@
 
 .nav-item a {
     font-family: poppins;
-    color: var(--light-color);
+    color: #1d1d1d;
     text-decoration: none;
     position: relative;
     font-weight: 600;
@@ -45,17 +61,32 @@
 
 .nav-icon {
     font-family: poppins;
-    background-color: #1d1d1d;
+    background-color: #ffffff;
     padding: 10px 20px;
     border-radius: 50px;
     font-weight: 600;
+}
+
+.nav-icon:last-child {
+    background-color: #1b5e20;
+    color: var(--light-color);
 }
 
 .GooglePlay-logo {
     width: 12px;
 }
 
-.nav-link {
+.nav-linkLogin {
+    color: var(--dark-color);
+    text-decoration: none;
+    position: relative;
+    transition: color 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-linkOpen_App {
     color: var(--light-color);
     text-decoration: none;
     position: relative;

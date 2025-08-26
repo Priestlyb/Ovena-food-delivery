@@ -1,32 +1,30 @@
 import 'react'
 import './JobPromo.css'
-import pickupStation from "../../assets/pickupStation.png"
-import growBusiness from "../../assets/growBusiness.jpg"
+import DeliveryManAds from "../../assets/DeliveryManAds.svg"
+import growBusiness from "../../assets/DeliciousFood.svg"
 
 function JobPromo() {
   return (
     <div className='job_promo'>
 
+      <h1 className='job_promo_title'>Creating a partnership that unlocks growth for both riders and businesses.</h1>
+
       <div className='job_promo_contents'>
 
         <div className='job_promo_content'>
           <div className='job_promo_content_text'>
-            <h4>Sign up to Over and get paid</h4>
-            <p>Deliver with the #1 Food and Drink App in the NIgeria. As a delivery driver, you'll make money and work on your schedule. Sign up in minutes.</p>
+            <h4>Get paid to sign up with Ovena.</h4>
+            <p>Deliver with Nigeria's #1 food and drink app. Make money and be your own boss, working on your schedule. Sign up in just minutes.</p>
             <a href="/">Become a Rider</a>
           </div>
-          <div className='job_promo_content_image'>
-            <img src={pickupStation} alt="" />
-          </div>
+            <img className='job_promo_content_image' src={DeliveryManAds} alt="DeliveryManAds" />
         </div>
 
         <div className='job_promo_content'>
-          <div className='job_promo_content_image'>
-            <img src={growBusiness} alt="" />
-          </div>
+            <img className='job_promo_content_image' src={growBusiness} alt="" />
           <div className='job_promo_content_text'>
             <h4>Grow your business with Ovena</h4>
-            <p>Businesses large and small partner with Ovena to reach new customers, increase order volume, and drive more sales.</p>
+            <p>Businesses big and small partner with Ovena to grow their customer base, increase order volume, and boost sales.</p>
             <a href="/">Become a Partner</a>
           </div>
         </div>
@@ -36,9 +34,9 @@ function JobPromo() {
       <div className='job_promo_heading'>
         <div className='job_promo_overlay'></div>
         <div className='job_promo_heading_text'>
-          <h2>Get grocery and convenience store essentials</h2>
-          <h1>Grocery delivery, exactly how you want it.</h1>
-          <p>Shop from home and fill your cart with fresh produce, frozen entrees, deli delights and more.</p>
+          <h1>Order groceries and convenience essentials.</h1>
+          <h3>Get groceries, exactly how you want.</h3>
+          <p>Fill your cart with fresh produce, frozen entrees, and deli favorites without leaving home.</p>
           <a>Shop Groceries</a>
         </div>
       </div>
