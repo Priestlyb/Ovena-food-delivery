@@ -24,7 +24,9 @@ function HeroSection() {
       </nav>
 
       {/* Main Content */}
-      <div className="hero-content">
+      <div
+        data-aos="fade-up"
+        data-aos-duration="2000" className="hero-content">
         <h1>Get your first order delivered for ₦0</h1>
 
         {/* Input Section */}
@@ -38,21 +40,30 @@ function HeroSection() {
           <h3>Nearby Addresses</h3>
           <p>📍 Use current location <br /><span>Enable location service</span></p>
         </div>*/}
-      </div> 
+      </div>
 
       {/* Food Images */}
       <img
         src={Pizza}
+        data-aos="fade-down-right"
         className="food-img top"
       />
       <img
         src={HandWithRice}
         alt="HandWithRice"
+        data-aos="fade-right"
+        data-aos-anchor="#example-anchor"
+        data-aos-offset="500"
+        data-aos-duration="8000"
         className="food-img left"
       />
       <img
         src={Spaghetti}
         alt="Spaghetti"
+        data-aos="fade-left"
+        data-aos-anchor="#example-anchor"
+        data-aos-offset="500"
+        data-aos-duration="8000"
         className="food-img right"
       />
       <img

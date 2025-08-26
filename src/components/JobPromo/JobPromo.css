@@ -91,7 +91,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: white;
+  background-color: #f9f9f9;
   border-radius: 8px;
   padding: 20px;
 }
