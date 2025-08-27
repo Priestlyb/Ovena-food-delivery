@@ -16,7 +16,6 @@ function ProductPromo() {
           <a href="/">Shop Now</a>
         </div>
         <img data-aos="fade-left"
-          data-aos-offset="500"
           data-aos-duration="1000" className='ShopNow_image' src={DeliveryManAds} alt="" />
       </div>
       <div>

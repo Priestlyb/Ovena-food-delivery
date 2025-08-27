@@ -17,7 +17,7 @@ const CountUpStat = ({ end, label, prefix = '', suffix = '' }) => {
           <CountUp
             start={0}
             end={end}
-            duration={4}
+            duration={1.2}
             separator=","
             prefix={prefix}
             suffix={suffix}

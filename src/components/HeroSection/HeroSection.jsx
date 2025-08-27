@@ -18,7 +18,10 @@ function HeroSection() {
           <img src={Pizza} alt="LogoPizza" />
         </div>
         <div className="Ovena_Toplogo">
-          <img src={logo} alt="Ovena_Toplogo" /> Ovena
+          <img data-aos="fade-right"
+            data-aos-anchor="#example-anchor"
+            data-aos-offset="500"
+            data-aos-duration="7000" src={logo} alt="Ovena_Toplogo" /> Ovena
         </div>
         <div className="auth-buttons">
           <button className="signin">Login</button>

@@ -18,7 +18,7 @@
 }
 
 .StatsSection::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: 0;
   left: 0;
@@ -42,9 +42,14 @@
 }
 
 @media (max-width: 768px) {
-    .StatsSection {
-        flex-direction: column;
-    }
+  .CountUpStat {
+    padding: 0;
+  }
+  .StatsSection {
+    padding: 100px 75px;
+    text-align: center;
+    flex-direction: column;
+  }
   .countup-number {
     font-size: 3rem;
   }
