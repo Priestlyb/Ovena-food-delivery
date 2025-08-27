@@ -7,7 +7,7 @@ import { useInView } from 'react-intersection-observer';
 const CountUpStat = ({ end, label, prefix = '', suffix = '' }) => {
   const [ref, inView] = useInView({
     triggerOnce: false,
-    threshold: 0.5,
+    threshold: 0.1,
   });
 
   return (

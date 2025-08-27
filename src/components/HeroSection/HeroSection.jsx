@@ -5,6 +5,9 @@ import Spaghetti from '../../assets/Spaghetti.svg';
 import Pizza from '../../assets/Pizza.png';
 import HandWithRice from '../../assets/HandWithRice.svg';
 import Groceries from '../../assets/Groceries.png';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faArrowRight } from '@fortawesome/free-solid-svg-icons';
+
 
 function HeroSection() {
   return (
@@ -32,7 +35,7 @@ function HeroSection() {
         {/* Input Section */}
         <div className="search-box">
           <input type="text" placeholder="Enter delivery address" />
-          <button className="search-btn">→</button>
+          <button className="search-btn"><FontAwesomeIcon icon={faArrowRight} className="big-icon" /></button>
         </div>
 
         {/* Location Box 

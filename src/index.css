@@ -1,5 +1,6 @@
 body {
-    margin: 0;
+  margin: 0;
+  overflow-x: hidden;
 }
 
 /* For browsers like Chrome, Safari, and newer versions of Edge */
@@ -9,5 +10,10 @@ body::-webkit-scrollbar {
 
 /* For browsers like Firefox */
 html {
-  scrollbar-width: none;
+  scrollbar-width: none; /* Firefox */
+}
+
+/* For Chrome, Safari, Edge (WebKit browsers) */
+body::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
 }

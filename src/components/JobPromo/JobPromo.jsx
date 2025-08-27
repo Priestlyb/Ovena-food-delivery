@@ -22,7 +22,7 @@ function JobPromo() {
         </div>
 
         <div data-aos="fade-bottom"
-          data-aos-duration="4000"  className='job_promo_content'>
+          data-aos-duration="4000" className='job_promo_content'>
           <img className='job_promo_content_image' src={growBusiness} alt="" />
           <div className='job_promo_content_text'>
             <h4>Grow your business with Ovena</h4>
@@ -39,7 +39,10 @@ function JobPromo() {
           <h1>Order groceries and convenience essentials.</h1>
           <h3>Get groceries, exactly how you want.</h3>
           <p>Fill your cart with fresh produce, frozen entrees, and deli favorites without leaving home.</p>
-          <a>Shop Groceries</a>
+          <a data-aos="fade-zoom-in"
+            data-aos-easing="ease-in-back"
+            data-aos-delay="300"
+            data-aos-offset="0" href='/'>Shop Groceries</a>
         </div>
       </div>
     </div>
