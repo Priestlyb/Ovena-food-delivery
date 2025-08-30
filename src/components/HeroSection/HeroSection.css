@@ -87,6 +87,7 @@
 .search-box {
   display: flex;
   margin: 0 auto;
+  margin-top: 25px;
   width: 400px;
   max-width: 90%;
   background: #fff;
