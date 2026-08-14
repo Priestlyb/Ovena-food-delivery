@@ -1,10 +1,10 @@
 import 'react'
 import "./ProductPromo.css"
 import DogSupplies from "../../assets/DogSupplies.svg"
-import BeautyAndEssentials from "../../assets/BeautyAndEssentials.jpg"
-import MiniBar from "../../assets/MiniBar.svg"
-import OfferingFlowers from "../../assets/OfferingFlowers.svg"
-import DeliveryManAds from "../../assets/FoodDelivery.png"
+import BeautyAndEssentials from "../../assets/BeautyAndEssentials.webp"
+import MiniBar from "../../assets/MiniBar.webp"
+import OfferingFlowers from "../../assets/OfferingFlowers.webp"
+import FoodDelivery from "../../assets/FoodDelivery.png"
 
 function ProductPromo() {
   return (
@@ -16,7 +16,7 @@ function ProductPromo() {
           <a href="/">Shop Now</a>
         </div>
         <img data-aos="fade-left"
-          data-aos-duration="1000" className='ShopNow_image' src={DeliveryManAds} alt="" />
+          data-aos-duration="1000" className='ShopNow_image' src={FoodDelivery} alt="" />
       </div>
       <div>
         <h2>Taking the hassle out of your to-dos and gift-giving</h2>

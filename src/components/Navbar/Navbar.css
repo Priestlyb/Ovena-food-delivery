@@ -1,179 +1,392 @@
 :root {
-    --primary-color: #e79e0a;
-    --dark-color: #d44c0c;
-    --light-color: #fff;
+  --primary-color: #e79e0a;
+  --dark-color: #d44c0c;
+  --light-color: #fff;
 }
 
+/* =========================
+   NAVBAR
+========================= */
+
 .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem 3rem;
-    background-color: var(--dark-color);
-    position: fixed; /* keep it always at top */
-    top: 0;
-    left: 0;
-    right: 0;
-    font-family: poppins;
-    font-weight: 200;
-    z-index: 999;
-    transform: translateY(-100%);
-    opacity: 0;
-    transition: transform 0.4s ease, opacity 0.4s ease;
+  width: 100%;
+  box-sizing: border-box;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 1rem 3rem;
+
+  background-color: var(--dark-color);
+
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  z-index: 9999;
+
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+
+  transform: translateY(-100%);
+  opacity: 0;
+
+  transition:
+    transform 0.4s ease,
+    opacity 0.4s ease;
 }
 
 .navbar.visible {
-    transform: translateY(0);
-    opacity: 1;
+  transform: translateY(0);
+  opacity: 1;
 }
 
 .navbar.hidden {
-    transform: translateY(-100%);
-    opacity: 0;
+  transform: translateY(-100%);
+  opacity: 0;
 }
 
+/* =========================
+   LOGO
+========================= */
+
 .navbar-brand {
-    font-size: 1.5rem;
-    color: var(--light-color);
-    text-decoration: none;
+  display: flex;
+  align-items: center;
+
+  text-decoration: none;
+
+  flex-shrink: 0;
 }
 
 .navbar-brand img {
-    width: 40px;
+  width: 45px;
+  height: auto;
+  display: block;
+}
+
+/* =========================
+   MENU
+========================= */
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
 }
 
 .navbar-nav {
-    display: flex;
-    gap: 25px;
-    align-items: center;
-    list-style: none;
-    margin: 0;
-    padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  list-style: none;
+
+  margin: 0;
+  padding: 0;
 }
 
-.nav-item a {
-    font-family: poppins;
-    color: #1d1d1d;
-    text-decoration: none;
-    position: relative;
-    font-weight: 600;
+/* =========================
+   NAV ITEMS
+========================= */
+
+.nav-item {
+  margin: 0;
+  padding: 0;
 }
 
-.nav-icon {
-    font-family: poppins;
-    background-color: #ffffff;
-    padding: 10px 20px;
-    border-radius: 50px;
-    font-weight: 600;
-}
-
-.nav-icon:last-child {
-    background-color: #1b5e20;
-    color: var(--light-color);
-}
-
-.GooglePlay-logo {
-    width: 12px;
-}
+/* =========================
+   LOGIN
+========================= */
 
 .nav-linkLogin {
-    color: var(--dark-color);
-    text-decoration: none;
-    position: relative;
-    transition: color 0.3s ease;
-    display: flex;
-    align-items: center;
-    gap: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 80px;
+
+  padding: 10px 20px;
+
+  border-radius: 50px;
+
+  background-color: #ffffff;
+
+  color: var(--dark-color);
+
+  text-decoration: none;
+
+  font-size: 0.95rem;
+  font-weight: 600;
+
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
 }
+
+.nav-linkLogin:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* =========================
+   OPEN APP
+========================= */
 
 .nav-linkOpen_App {
-    color: var(--light-color);
-    text-decoration: none;
-    position: relative;
-    transition: color 0.3s ease;
-    display: flex;
-    align-items: center;
-    gap: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 100px;
+
+  padding: 10px 20px;
+
+  border-radius: 50px;
+
+  background-color: #1b5e20;
+
+  color: var(--light-color);
+
+  text-decoration: none;
+
+  font-size: 0.95rem;
+  font-weight: 600;
+
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
 }
 
-.nav-link:hover, .nav-link:active {
-    color: var(--primary-color);
+.nav-linkOpen_App:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
 }
+
+/* =========================
+   HAMBURGER
+========================= */
 
 .navbar-toggler {
-    display: none; 
-    background: none;
-    border: none;
-    cursor: pointer;
-    font-size: 1.5rem;
-    color: var(--light-color);
+  display: none;
+
+  width: 44px;
+  height: 44px;
+
+  padding: 0;
+
+  border: none;
+  background: transparent;
+
+  cursor: pointer;
+
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
 }
 
 .navbar-toggler-icon {
-    width: 20px;
-    height: 3px;
-    background-color: var(--light-color);
-    display: block;
-    position: relative;
-    transition: transform 0.3s ease-in-out;
+  width: 24px;
+  height: 2px;
+
+  background-color: var(--light-color);
+
+  display: block;
+
+  position: relative;
+
+  transition: background-color 0.3s ease;
 }
 
 .navbar-toggler-icon::before,
 .navbar-toggler-icon::after {
-    content: ''; 
-    width: 20px;
-    height: 3px;
-    background-color: var(--light-color); 
-    position: absolute;
-    left: 0;
-    transition: transform 0.3s ease-in-out, top 0.3s ease-in-out;
+  content: "";
+
+  width: 24px;
+  height: 2px;
+
+  background-color: var(--light-color);
+
+  position: absolute;
+  left: 0;
+
+  transition:
+    transform 0.3s ease,
+    top 0.3s ease;
 }
 
 .navbar-toggler-icon::before {
-    top: -6px;
+  top: -7px;
 }
 
 .navbar-toggler-icon::after {
-    top: 6px;
+  top: 7px;
 }
 
+/* Hamburger -> X */
+
+.navbar-toggler.active .navbar-toggler-icon {
+  background-color: transparent;
+}
+
+.navbar-toggler.active .navbar-toggler-icon::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+
+.navbar-toggler.active .navbar-toggler-icon::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0.9rem 2rem;
+  }
+
+  .navbar-nav {
+    gap: 12px;
+  }
+
+  .nav-linkLogin,
+  .nav-linkOpen_App {
+    padding: 9px 17px;
+    font-size: 0.9rem;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
 
 @media (max-width: 768px) {
-    .navbar {
-        flex-wrap: wrap;
-    }
+  .navbar {
+    padding: 0.8rem 1.25rem;
 
-.navbar-brand img {
-    width: 45px;
+    flex-wrap: wrap;
+  }
+
+  .navbar-brand img {
+    width: 42px;
+  }
+
+  /* Show hamburger */
+
+  .navbar-toggler {
+    display: flex;
+  }
+
+  /* Mobile menu */
+
+  .navbar-menu {
+    width: 100%;
+
+    max-height: 0;
+
+    overflow: hidden;
+
+    display: block;
+
+    opacity: 0;
+
+    transition:
+      max-height 0.35s ease,
+      opacity 0.25s ease;
+  }
+
+  .navbar-menu.is-open {
+    max-height: 220px;
+    opacity: 1;
+  }
+
+  /* Mobile nav */
+
+  .navbar-nav {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 12px;
+
+    padding: 1rem 0 0;
+  }
+
+  .nav-item {
+    width: 100%;
+  }
+
+  .nav-linkLogin,
+  .nav-linkOpen_App {
+    width: 100%;
+    box-sizing: border-box;
+
+    min-height: 46px;
+
+    padding: 11px 20px;
+
+    font-size: 0.95rem;
+  }
 }
 
-    .navbar-toggler {
-        display: block; 
-    }
+/* =========================
+   SMALL PHONES
+========================= */
 
-    .navbar-menu {
-        width: 100%;
-        max-height: 0;
-        overflow: hidden;
-        transition: max-height 0.3s ease-in-out;
-    }
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0.7rem 1rem;
+  }
 
-    .navbar-menu.is-open {
-        max-height: 40%;
-    }
+  .navbar-brand img {
+    width: 38px;
+  }
 
-    .navbar-nav {
-        flex-direction: column;
-        width: 100%;
-        text-align: center;
-        padding-top: 1rem;
-    }
+  .navbar-toggler {
+    width: 42px;
+    height: 42px;
+  }
 
-    .nav-item {
-        margin: 0.5rem 0;
-    }
+  .navbar-toggler-icon,
+  .navbar-toggler-icon::before,
+  .navbar-toggler-icon::after {
+    width: 22px;
+  }
 
-    .nav-link {
-        display: block;
-    }
+  .navbar-nav {
+    gap: 10px;
+  }
+
+  .nav-linkLogin,
+  .nav-linkOpen_App {
+    min-height: 44px;
+    font-size: 0.9rem;
+  }
+}
+
+/* =========================
+   VERY SMALL PHONES
+========================= */
+
+@media (max-width: 360px) {
+  .navbar {
+    padding-left: 0.8rem;
+    padding-right: 0.8rem;
+  }
+
+  .navbar-brand img {
+    width: 35px;
+  }
+
+  .navbar-toggler {
+    width: 40px;
+    height: 40px;
+  }
 }

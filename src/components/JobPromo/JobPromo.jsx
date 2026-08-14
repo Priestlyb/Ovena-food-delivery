@@ -1,7 +1,7 @@
 import 'react'
 import './JobPromo.css'
-import DeliveryManAds from "../../assets/DeliveryManAds.svg"
-import growBusiness from "../../assets/DeliciousFood.svg"
+import DeliveryManAds from "../../assets/DeliveryManAds.webp"
+import growBusiness from "../../assets/DeliciousFood.webp"
 
 function JobPromo() {
   return (

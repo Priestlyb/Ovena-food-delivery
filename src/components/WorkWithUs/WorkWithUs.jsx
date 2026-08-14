@@ -1,6 +1,6 @@
 import 'react'
 import "./WorkWithUs.css"
-import DeliveryMan from '../../assets/DeliveryMan.svg';
+import DeliveryMan from '../../assets/DeliveryMan.webp';
 import SmartPhoneAd from '../../assets/SmartPhoneAd.svg';
 import CoffeeStore from '../../assets/Restuarant.svg';
 
