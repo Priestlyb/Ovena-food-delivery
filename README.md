@@ -260,7 +260,7 @@ Unauthorized redistribution, reproduction, or commercial use of the source code 
 ## Links
 
 - **Website:** https://www.ovenadelivery.com/
-- **Repository:** `<your-repository-url>`
+- **Repository:** https://github.com/Priestlyb/Ovena-food-delivery
 
 ---
 
