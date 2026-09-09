@@ -1,174 +1,789 @@
+/* ==========================================================================
+   Job Promo
+   ========================================================================== */
+
 .job_promo {
-  margin-bottom: 50px;
+  position: relative;
+
+  width: 100%;
+  margin: 0;
+
   display: flex;
   flex-direction: column;
   align-items: center;
+
+  overflow: hidden;
+  box-sizing: border-box;
+
+  background: #ffffff;
+}
+
+/* ==========================================================================
+   Introduction
+   ========================================================================== */
+
+.job_promo_intro {
+  width: min(100%, 850px);
+
+  margin: 0 auto;
+  padding: 100px 24px 65px;
+
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.job_promo_kicker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  margin-bottom: 17px;
+
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+
+  color: #d44c0c;
+}
+
+.job_promo_kicker::before,
+.job_promo_kicker::after {
+  content: "";
+
+  width: 24px;
+  height: 1px;
+
+  background: currentColor;
+  opacity: 0.4;
 }
 
 .job_promo_title {
-  font-family: poppins;
-  text-transform: uppercase;
-  text-align: center;
-  width: 60%;
+  width: 100%;
+  margin: 0;
+
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 1.08;
+  font-weight: 700;
+
+  letter-spacing: -0.045em;
+
+  color: #171717;
 }
 
-.job_promo_overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: rgba(0, 0, 0, 0.5);
-  z-index: 1;
+.job_promo_title span {
+  color: #d44c0c;
 }
 
-.job_promo_heading {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 100vh;
-  width: 100vw;
-  position: relative;
-  color: white;
-  background-image: url(../../assets/OverLayImg.jpg);
-  background-repeat: no-repeat;
-  background-size: cover;
-  z-index: -1;
+.job_promo_intro_text {
+  max-width: 650px;
+
+  margin: 22px auto 0;
+
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+
+  color: #747474;
 }
 
-.job_promo_heading_text {
-  display: flex;
-  flex-direction: column;
-  position: relative;
-  z-index: 1;
-  text-align: center;
-  justify-content: center;
-  align-items: center;
-}
-
-.job_promo_heading_text h1 {
-  font-size: 2em;
-  color: aliceblue;
-  font-family: poppins;
-}
-
-.job_promo_heading_text h3 {
-  font-size: 1.1em;
-  font-family: inter;
-  background-color: #d44c0c;
-  padding: 20px;
-  border-radius: 80px 50px 80px 50px;
-}
-
-.job_promo_heading_text p {
-  font-size: 1.1em;
-  color: #ddd;
-  font-family: inter;
-}
-
-.job_promo_heading_text a {
-  margin-top: 15px;
-  background-color: #d44c0c;
-  border-radius: 25px;
-  color: #fff;
-  padding: 15px;
-  font-family: poppins;
-  font-weight: 600;
-  text-decoration: none;
-}
+/* ==========================================================================
+   Promo Cards Container
+   ========================================================================== */
 
 .job_promo_contents {
+  width: min(100%, 1180px);
+
+  margin: 0 auto;
+
+  padding: 0 24px 90px;
+
   display: flex;
-  position: relative;
   flex-direction: column;
-  gap: 20px;
-  padding: 20px;
-  z-index: -1;
-  background-color: #f9f9f9;
+  gap: 24px;
+
+  box-sizing: border-box;
 }
+
+/* ==========================================================================
+   Promo Card
+   ========================================================================== */
 
 .job_promo_content {
+  position: relative;
+
+  width: 100%;
+  min-height: 430px;
+
   display: flex;
+  align-items: stretch;
   justify-content: space-between;
-  align-items: center;
-  background-color: #f9f9f9;
-  border-radius: 8px;
-  padding: 20px;
+
+  overflow: hidden;
+
+  border: 1px solid rgba(20, 20, 20, 0.07);
+  border-radius: 30px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ffffff 0%,
+      #fafafa 100%
+    );
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.035),
+    0 25px 60px rgba(0, 0, 0, 0.035);
+
+  box-sizing: border-box;
+
+  transition:
+    transform 350ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 350ms ease,
+    border-color 350ms ease;
 }
 
-.job_promo_content_image {
-  width: 500px;
-  border-radius: 8px;
+.job_promo_content:hover {
+  transform: translateY(-5px);
+
+  border-color: rgba(212, 76, 12, 0.14);
+
+  box-shadow:
+    0 18px 45px rgba(0, 0, 0, 0.07),
+    0 30px 75px rgba(212, 76, 12, 0.06);
 }
+
+/* Decorative glow */
+.job_promo_content::before {
+  content: "";
+
+  position: absolute;
+
+  width: 300px;
+  height: 300px;
+
+  top: -170px;
+  left: -120px;
+
+  border-radius: 50%;
+
+  background: rgba(212, 76, 12, 0.055);
+
+  filter: blur(35px);
+
+  pointer-events: none;
+}
+
+.job_promo_content_reverse::before {
+  left: auto;
+  right: -120px;
+}
+
+/* ==========================================================================
+   Text
+   ========================================================================== */
 
 .job_promo_content_text {
+  position: relative;
+  z-index: 2;
+
+  width: 52%;
+  max-width: 580px;
+
+  padding: 60px;
+
   display: flex;
   flex-direction: column;
-  padding: 50px;
+  align-items: flex-start;
+  justify-content: center;
+
+  box-sizing: border-box;
 }
 
-.job_promo_content_text h4 {
-  font-size: 2rem;
-  font-family: poppins;
-  text-transform: capitalize;
+.job_promo_content_label {
+  margin-bottom: 13px;
+
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+
+  color: #d44c0c;
+}
+
+.job_promo_content_text h2 {
+  max-width: 500px;
+
+  margin: 0;
+
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.12;
+  font-weight: 700;
+
+  letter-spacing: -0.035em;
+
+  color: #181818;
 }
 
 .job_promo_content_text p {
-  font-size: 1.2rem;
-  color: #555;
-  font-family: inter;
+  max-width: 500px;
+
+  margin: 18px 0 0;
+
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  line-height: 1.75;
+
+  color: #707070;
 }
 
-.job_promo_content_text a {
-  width: fit-content;
-  margin-top: 25px;
-  background-color: #d44c0c;
-  border-radius: 25px;
-  color: #fff;
-  padding: 15px;
-  font-family: poppins;
-  font-weight: 600;
+/* ==========================================================================
+   Image
+   ========================================================================== */
+
+.job_promo_content_image_wrapper {
+  position: relative;
+
+  width: 48%;
+  min-height: 430px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f5f5f5,
+      #eeeeee
+    );
+
+  box-sizing: border-box;
+}
+
+.job_promo_content_image_wrapper::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.2),
+      transparent 30%
+    );
+
+  pointer-events: none;
+}
+
+.job_promo_content_image {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  min-width: 0;
+  min-height: 0;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition:
+    transform 700ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    filter 500ms ease;
+}
+
+.job_promo_content:hover
+.job_promo_content_image {
+  transform: scale(1.045);
+}
+
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
+
+.job_promo_button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  margin-top: 28px;
+  padding: 12px 18px;
+
+  border: 1px solid rgba(212, 76, 12, 0.12);
+  border-radius: 999px;
+
+  background: rgba(212, 76, 12, 0.07);
+
+  color: #d44c0c;
+
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 750;
+
   text-decoration: none;
+
+  transition:
+    color 250ms ease,
+    background 250ms ease,
+    border-color 250ms ease,
+    transform 250ms ease,
+    box-shadow 250ms ease;
 }
 
-@media (max-width: 768px) {
-  .job_promo_contents {
-    margin: 30px 50px;
-    padding: 0;
-  }
+.job_promo_button:hover {
+  color: #ffffff;
 
-  .job_promo_title {
-    width: 90%;
-    margin: 0;
-    font-size: 1.4rem;
-    padding: 15px;
-    color: #fff;
-    background-color: #d44c0c;
-    margin-top: 60px;
-    border-radius: 50px 10px 20px 30px;
+  background: #d44c0c;
+  border-color: #d44c0c;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 10px 25px rgba(212, 76, 12, 0.2);
+}
+
+.job_promo_arrow {
+  font-size: 17px;
+  line-height: 1;
+
+  transition: transform 250ms ease;
+}
+
+.job_promo_button:hover .job_promo_arrow,
+.job_promo_hero_button:hover .job_promo_arrow {
+  transform: translateX(4px);
+}
+
+.job_promo_button:focus-visible,
+.job_promo_hero_button:focus-visible {
+  outline: 3px solid rgba(212, 76, 12, 0.25);
+  outline-offset: 4px;
+}
+
+/* ==========================================================================
+   Grocery Hero
+   ========================================================================== */
+
+.job_promo_heading {
+  position: relative;
+
+  width: 100%;
+  min-height: 620px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 80px 24px;
+
+  overflow: hidden;
+
+  color: #ffffff;
+
+  background-image:
+    url("../../assets/OverLayImg.jpg");
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+
+  box-sizing: border-box;
+}
+
+/* Dark cinematic overlay */
+.job_promo_overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.72) 0%,
+      rgba(0, 0, 0, 0.52) 45%,
+      rgba(0, 0, 0, 0.68) 100%
+    );
+
+  z-index: 0;
+}
+
+/* Orange ambient glow */
+.job_promo_heading::before {
+  content: "";
+
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(212, 76, 12, 0.2),
+      transparent 68%
+    );
+
+  filter: blur(10px);
+
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ==========================================================================
+   Hero Grid
+   ========================================================================== */
+
+.job_promo_hero_grid {
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 255, 255, 0.035) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.035) 1px,
+      transparent 1px
+    );
+
+  background-size: 55px 55px;
+
+  mask-image:
+    linear-gradient(
+      to bottom,
+      transparent,
+      black 30%,
+      black 70%,
+      transparent
+    );
+
+  pointer-events: none;
+
+  opacity: 0.45;
+
+  z-index: 1;
+}
+
+/* ==========================================================================
+   Hero Content
+   ========================================================================== */
+
+.job_promo_heading_content {
+  position: relative;
+  z-index: 3;
+
+  width: min(100%, 760px);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+}
+
+.job_promo_hero_kicker {
+  display: inline-flex;
+  align-items: center;
+
+  margin-bottom: 18px;
+
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.job_promo_heading_content h2 {
+  margin: 0;
+
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.04;
+  font-weight: 700;
+
+  letter-spacing: -0.045em;
+
+  color: #ffffff;
+}
+
+.job_promo_heading_content h2 span {
+  color: #ff7134;
+}
+
+.job_promo_hero_badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-top: 24px;
+  padding: 9px 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(12px);
+
+  font-family: "Inter", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.badge_dot {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: #ff7134;
+
+  box-shadow:
+    0 0 0 4px rgba(255, 113, 52, 0.12),
+    0 0 15px rgba(255, 113, 52, 0.5);
+}
+
+.job_promo_heading_content p {
+  max-width: 590px;
+
+  margin: 20px auto 0;
+
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* ==========================================================================
+   Hero Button
+   ========================================================================== */
+
+.job_promo_hero_button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+
+  margin-top: 30px;
+  padding: 14px 21px;
+
+  border: 1px solid #d44c0c;
+  border-radius: 999px;
+
+  background: #d44c0c;
+
+  color: #ffffff;
+
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 750;
+
+  text-decoration: none;
+
+  box-shadow:
+    0 12px 35px rgba(212, 76, 12, 0.3);
+
+  transition:
+    transform 250ms ease,
+    background 250ms ease,
+    box-shadow 250ms ease;
+}
+
+.job_promo_hero_button:hover {
+  background: #e35a18;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 16px 40px rgba(212, 76, 12, 0.4);
+}
+
+/* ==========================================================================
+   Tablet
+   ========================================================================== */
+
+@media (max-width: 950px) {
+  .job_promo_intro {
+    padding-top: 80px;
   }
 
   .job_promo_content {
-    padding: 0px;
-    flex-direction: column-reverse;
-  }
-
-  .job_promo_content_image {
-    order: 2;
-    width: 350px;
-    margin-top: 30px;
-  }
-
-  .job_promo_content_text h4 {
-    margin-bottom: 0;
+    min-height: 390px;
   }
 
   .job_promo_content_text {
-    padding: 0;
-    margin: 0;
+    padding: 42px;
   }
 
-  .job_promo_content_text a {
-  font-size: 1.1em;
+  .job_promo_content_image_wrapper {
+    min-height: 390px;
+  }
+
+  .job_promo_content_text h2 {
+    font-size: 30px;
+  }
+}
+
+/* ==========================================================================
+   Mobile
+   ========================================================================== */
+
+@media (max-width: 768px) {
+  .job_promo_intro {
+    padding: 70px 22px 45px;
+  }
+
+  .job_promo_title {
+    font-size: clamp(30px, 9vw, 40px);
+  }
+
+  .job_promo_intro_text {
+    margin-top: 17px;
+    font-size: 14px;
+  }
+
+  .job_promo_contents {
+    padding: 0 20px 65px;
+    gap: 18px;
+  }
+
+  .job_promo_content,
+  .job_promo_content_reverse {
+    min-height: auto;
+
+    flex-direction: column;
+
+    border-radius: 24px;
+  }
+
+  .job_promo_content_text {
+    width: 100%;
+
+    padding: 32px 26px 30px;
+
+    order: 2;
+  }
+
+  .job_promo_content_image_wrapper {
+    width: 100%;
+    height: 260px;
+    min-height: 260px;
+
+    order: 1;
+  }
+
+  .job_promo_content_text h2 {
+    font-size: 27px;
+  }
+
+  .job_promo_content_text p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .job_promo_button {
+    margin-top: 23px;
+  }
+
+  /* Grocery hero */
+  .job_promo_heading {
+    min-height: 570px;
+
+    padding: 70px 22px;
+  }
+
+  .job_promo_heading_content h2 {
+    font-size: clamp(38px, 11vw, 52px);
+  }
+
+  .job_promo_heading_content p {
+    font-size: 14px;
+  }
+
+  .job_promo_hero_badge {
+    font-size: 10px;
+  }
+
+  .job_promo_hero_button {
+    margin-top: 25px;
+  }
+}
+
+/* ==========================================================================
+   Small Mobile
+   ========================================================================== */
+
+@media (max-width: 420px) {
+  .job_promo_intro {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .job_promo_contents {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .job_promo_content_text {
+    padding: 28px 22px;
+  }
+
+  .job_promo_content_image_wrapper {
+    height: 235px;
+    min-height: 235px;
+  }
+
+  .job_promo_content_text h2 {
+    font-size: 25px;
+  }
+
+  .job_promo_heading {
+    min-height: 540px;
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+}
+
+/* ==========================================================================
+   Reduced Motion
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .job_promo_content,
+  .job_promo_content_image,
+  .job_promo_button,
+  .job_promo_hero_button,
+  .job_promo_arrow {
+    transition: none;
+  }
+
+  .job_promo_content:hover {
+    transform: none;
+  }
+
+  .job_promo_content:hover
+  .job_promo_content_image {
+    transform: none;
   }
 }

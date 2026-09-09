@@ -1,20 +1,68 @@
-import 'react';
+import React from "react";
 import "./CountUpStat.css";
-import CountUpStat from './CountUpStat.js';
-import roughEdgeSVG from '../../assets/rough-edge.svg';
+import CountUpStat from "./CountUpStat.js";
 
 function StatsSection() {
+  const stats = [
+    {
+      end: 500,
+      label: "Delivery Riders",
+      suffix: "+",
+    },
+    {
+      end: 1000,
+      label: "Cuisines + Groceries Available",
+      suffix: "+",
+    },
+    {
+      end: 2450,
+      label: "Orders Everyday",
+      suffix: "+",
+    },
+    {
+      end: 50000,
+      label: "Satisfied Customers",
+      suffix: "+",
+    },
+  ];
+
   return (
-    <div className="StatsSection">
-      <div style={{ clipPath: `url(${roughEdgeSVG})` }} className="rough-edge-clip">
-        <CountUpStat end={500} label="Delivery Riders
-" suffix="+" />
-        <CountUpStat end={1000} label="Cuisines + Groceries Available
-" suffix="+" />
-        <CountUpStat end={2450} label="Orders Everyday" suffix="+" />
-        <CountUpStat end={50000} label="satisfied customers" suffix="+" />
+    <section className="StatsSection">
+      {/* Decorative background elements */}
+      <div className="stats_glow stats_glow_one" />
+      <div className="stats_glow stats_glow_two" />
+
+      <div className="stats_grid" />
+
+      {/* Section header */}
+      <div className="stats_header">
+        <span className="stats_kicker">OVENA BY THE NUMBERS</span>
+
+        <h2>
+          Moving more of what
+          <span> matters.</span>
+        </h2>
+
+        <p>
+          Thousands of customers and delivery partners trust Ovena to make
+          everyday delivery simpler.
+        </p>
       </div>
-    </div>
+
+      {/* Statistics */}
+      <div className="rough-edge-clip">
+        {stats.map((stat, index) => (
+          <CountUpStat
+            key={stat.label}
+            end={stat.end}
+            label={stat.label}
+            suffix={stat.suffix}
+            index={index}
+          />
+        ))}
+      </div>
+    </section>
   );
 }
+
 export default StatsSection;

@@ -1,60 +1,575 @@
-.CountUpStat {
-  color: white;
-  display: flex;
-  font-family: poppins;
-  flex-direction: column;
-  padding: 10px;
-  align-items: center;
-  justify-content: center;
-}
+/* ==========================================================================
+   Ovena Stats Section
+   ========================================================================== */
 
 .StatsSection {
-  display: flex;
-  justify-content: space-evenly;
-  background: linear-gradient(white, #d44c0c 7%);
   position: relative;
-  padding: 100px;
+
+  width: 100%;
+
+  padding: 105px 24px 115px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  overflow: hidden;
+  isolation: isolate;
+
+  box-sizing: border-box;
+
+  color: #ffffff;
+
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(255, 255, 255, 0.13),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 85% 75%,
+      rgba(255, 255, 255, 0.08),
+      transparent 25%
+    ),
+    linear-gradient(135deg, #a83a08 0%, #d44c0c 45%, #e35a18 100%);
+}
+
+/* ==========================================================================
+   Decorative Glow
+   ========================================================================== */
+
+.stats_glow {
+  position: absolute;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  filter: blur(45px);
+
   z-index: -1;
 }
 
-.StatsSection::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 50px;
-  background: transparent;
-  transform: skewY(0deg);
-  transform-origin: top left;
-  background-color: white;
-  z-index: 1;
+.stats_glow_one {
+  width: 400px;
+  height: 400px;
+
+  top: -180px;
+  left: -150px;
+
+  background: rgba(255, 255, 255, 0.08);
 }
+
+.stats_glow_two {
+  width: 350px;
+  height: 350px;
+
+  right: -130px;
+  bottom: -170px;
+
+  background: rgba(255, 255, 255, 0.07);
+}
+
+/* ==========================================================================
+   Technical Grid
+   ========================================================================== */
+
+.stats_grid {
+  position: absolute;
+
+  inset: 0;
+
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+
+  background-size: 55px 55px;
+
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    black 20%,
+    black 80%,
+    transparent
+  );
+
+  pointer-events: none;
+
+  opacity: 0.7;
+
+  z-index: -1;
+}
+
+/* ==========================================================================
+   Header
+   ========================================================================== */
+
+.stats_header {
+  position: relative;
+  z-index: 2;
+
+  width: min(100%, 720px);
+
+  margin: 0 auto 60px;
+
+  padding: 0 10px;
+
+  text-align: center;
+
+  box-sizing: border-box;
+}
+
+.stats_kicker {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  margin-bottom: 17px;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 10px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.2em;
+
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.stats_kicker::before,
+.stats_kicker::after {
+  content: "";
+
+  width: 23px;
+  height: 1px;
+
+  background: currentColor;
+
+  opacity: 0.5;
+}
+
+.stats_header h2 {
+  margin: 0;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: clamp(34px, 5vw, 52px);
+
+  line-height: 1.08;
+
+  font-weight: 700;
+
+  letter-spacing: -0.04em;
+
+  color: #ffffff;
+}
+
+.stats_header h2 span {
+  color: #ffd1bc;
+}
+
+.stats_header p {
+  max-width: 590px;
+
+  margin: 18px auto 0;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 15px;
+
+  line-height: 1.75;
+
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* ==========================================================================
+   Stats Container
+   ========================================================================== */
+
+.rough-edge-clip {
+  position: relative;
+  z-index: 2;
+
+  width: min(100%, 1180px);
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  gap: 14px;
+
+  box-sizing: border-box;
+}
+
+/* ==========================================================================
+   Individual Stat
+   ========================================================================== */
+
+.CountUpStat {
+  position: relative;
+
+  min-width: 0;
+
+  opacity: 0;
+
+  animation: statsCardIn 800ms var(--stat-delay) cubic-bezier(0.2, 0.8, 0.2, 1)
+    forwards;
+}
+
+.CountUpStat_inner {
+  position: relative;
+
+  min-height: 245px;
+
+  padding: 34px 24px 30px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  overflow: hidden;
+
+  box-sizing: border-box;
+
+  border: 1px solid rgba(255, 255, 255, 0.16);
+
+  border-radius: 24px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.13),
+    rgba(255, 255, 255, 0.055)
+  );
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 18px 45px rgba(91, 25, 0, 0.13);
+
+  transition:
+    transform 350ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    background 350ms ease,
+    border-color 350ms ease,
+    box-shadow 350ms ease;
+}
+
+.CountUpStat_inner::before {
+  content: "";
+
+  position: absolute;
+
+  width: 150px;
+  height: 150px;
+
+  top: -90px;
+  right: -70px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  filter: blur(20px);
+
+  pointer-events: none;
+}
+
+.CountUpStat:hover .CountUpStat_inner {
+  transform: translateY(-7px);
+
+  border-color: rgba(255, 255, 255, 0.27);
+
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.17),
+    rgba(255, 255, 255, 0.07)
+  );
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    0 25px 55px rgba(91, 25, 0, 0.18);
+}
+
+/* ==========================================================================
+   Stat Number
+   ========================================================================== */
 
 .countup-number {
-  font-size: 4.5rem;
+  position: relative;
+  z-index: 2;
+
+  margin: 8px 0 5px;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: clamp(38px, 4vw, 58px);
+
+  line-height: 1;
+
   font-weight: 800;
+
+  letter-spacing: -0.045em;
+
+  color: #ffffff;
+
+  text-shadow: 0 8px 25px rgba(91, 25, 0, 0.16);
 }
+
+/* ==========================================================================
+   Stat Label
+   ========================================================================== */
 
 .countupLabel {
-  font-weight: 500;
-  font-size: 1.5rem;
+  position: relative;
+  z-index: 2;
+
+  max-width: 190px;
+
+  margin: 10px auto 0;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 13px;
+
+  line-height: 1.55;
+
+  font-weight: 600;
+
+  color: rgba(255, 255, 255, 0.78);
 }
 
-@media (max-width: 768px) {
-  .CountUpStat {
-    padding: 0;
+/* ==========================================================================
+   Number Indicator
+   ========================================================================== */
+
+.CountUpStat_index {
+  position: absolute;
+
+  top: 17px;
+  left: 19px;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 9px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.08em;
+
+  color: rgba(255, 255, 255, 0.45);
+}
+
+/* ==========================================================================
+   Decorative Line
+   ========================================================================== */
+
+.CountUpStat_line {
+  position: relative;
+  z-index: 2;
+
+  width: 32px;
+
+  height: 1px;
+
+  margin-top: 20px;
+
+  background: rgba(255, 255, 255, 0.35);
+
+  transition:
+    width 350ms ease,
+    background 350ms ease;
+}
+
+.CountUpStat:hover .CountUpStat_line {
+  width: 55px;
+
+  background: rgba(255, 255, 255, 0.7);
+}
+
+/* ==========================================================================
+   Entrance Animation
+   ========================================================================== */
+
+@keyframes statsCardIn {
+  from {
+    opacity: 0;
+
+    transform: translateY(30px) scale(0.97);
   }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ==========================================================================
+   Tablet
+   ========================================================================== */
+
+@media (max-width: 950px) {
   .StatsSection {
-    padding: 100px 75px;
-    text-align: center;
-    flex-direction: column;
+    padding: 85px 20px 95px;
   }
+
+  .stats_header {
+    margin-bottom: 45px;
+  }
+
+  .rough-edge-clip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 16px;
+
+    max-width: 760px;
+  }
+
+  .CountUpStat_inner {
+    min-height: 220px;
+  }
+
   .countup-number {
-    font-size: 3rem;
+    font-size: 48px;
+  }
+}
+
+/* ==========================================================================
+   Mobile
+   ========================================================================== */
+
+@media (max-width: 768px) {
+  .StatsSection {
+    padding: 75px 16px 80px;
+  }
+
+  .stats_header {
+    margin-bottom: 35px;
+
+    padding: 0 8px;
+  }
+
+  .stats_header h2 {
+    font-size: clamp(30px, 9vw, 40px);
+  }
+
+  .stats_header p {
+    margin-top: 15px;
+
+    font-size: 14px;
+  }
+
+  .rough-edge-clip {
+    width: 100%;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+  }
+
+  .CountUpStat_inner {
+    min-height: 190px;
+
+    padding: 30px 15px 24px;
+
+    border-radius: 20px;
+  }
+
+  .countup-number {
+    font-size: clamp(34px, 9vw, 43px);
   }
 
   .countupLabel {
-    font-size: 1.2rem;
+    max-width: 145px;
+
+    font-size: 11px;
+  }
+
+  .CountUpStat_index {
+    top: 13px;
+    left: 14px;
+
+    font-size: 8px;
+  }
+
+  .CountUpStat_line {
+    margin-top: 15px;
+  }
+}
+
+/* ==========================================================================
+   Small Mobile
+   ========================================================================== */
+
+@media (max-width: 420px) {
+  .StatsSection {
+    padding: 65px 12px 70px;
+  }
+
+  .stats_header {
+    margin-bottom: 30px;
+  }
+
+  .stats_header h2 {
+    font-size: 30px;
+  }
+
+  .stats_header p {
+    font-size: 13px;
+  }
+
+  .rough-edge-clip {
+    gap: 10px;
+  }
+
+  .CountUpStat_inner {
+    min-height: 175px;
+
+    padding: 27px 10px 20px;
+
+    border-radius: 18px;
+  }
+
+  .countup-number {
+    font-size: 32px;
+  }
+
+  .countupLabel {
+    font-size: 10px;
+    line-height: 1.45;
+  }
+}
+
+/* ==========================================================================
+   Reduced Motion
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .CountUpStat {
+    opacity: 1;
+
+    animation: none;
+  }
+
+  .CountUpStat_inner,
+  .CountUpStat_line {
+    transition: none;
+  }
+
+  .CountUpStat:hover .CountUpStat_inner {
+    transform: none;
   }
 }

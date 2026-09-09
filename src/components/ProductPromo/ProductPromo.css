@@ -1,126 +1,928 @@
+/* ==========================================================================
+   Product Promo
+   ========================================================================== */
+
 .product-promo {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  padding: 0 0 110px;
   display: flex;
-  text-align: center;
-  align-items: center;
-  justify-content: space-between;
-  padding: 60px 0;
-  background-color: #f9f9f9;
   flex-direction: column;
-}
-
-.ShopNow {
-  display: flex;
   align-items: center;
-  justify-content: space-between;
   overflow: hidden;
+  box-sizing: border-box;
+  background: #ffffff;
 }
 
-.ShopNow_text {
-  max-width: 50%;
-  padding: 20px;
+/* ==========================================================================
+   Hero
+   ========================================================================== */
+
+.product-promo_hero {
+  position: relative;
+  width: min(100%, 1180px);
+  min-height: 560px;
+  margin: 70px auto 0;
+  padding: 70px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(360px, 0.9fr);
+  align-items: center;
+  gap: 40px;
+  overflow: hidden;
+  box-sizing: border-box;
+  border: 1px solid rgba(20, 20, 20, 0.07);
+  border-radius: 34px;
+  background:
+    radial-gradient(
+      circle at 80% 50%,
+      rgba(212, 76, 12, 0.08),
+      transparent 32%
+    ),
+    linear-gradient(135deg, #ffffff 0%, #fafafa 55%, #f5f5f5 100%);
+  box-shadow:
+    0 12px 35px rgba(0, 0, 0, 0.035),
+    0 35px 80px rgba(0, 0, 0, 0.04);
+}
+
+/* Decorative hero grid */
+
+.product-promo_hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(rgba(20, 20, 20, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20, 20, 20, 0.025) 1px, transparent 1px);
+
+  background-size: 45px 45px;
+
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 25%,
+    black 75%,
+    transparent
+  );
+
+  pointer-events: none;
+}
+
+/* Hero content */
+
+.product-promo_hero_content {
+  position: relative;
+  z-index: 3;
+  max-width: 560px;
   text-align: left;
 }
 
-.ShopNow_text h1 {
-  font-size: 2rem;
-  font-family: poppins;
-  color: #333;
-  margin-bottom: 10px;
+.product-promo_kicker,
+.product-promo_section_kicker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  margin-bottom: 18px;
+
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  color: #d44c0c;
 }
 
-.ShopNow_text p {
-  font-size: 1rem;
-  font-family: inter;
-  color: #666;
-  margin-bottom: 15px;
+.product-promo_kicker::before,
+.product-promo_kicker::after,
+.product-promo_section_kicker::before,
+.product-promo_section_kicker::after {
+  content: "";
+
+  width: 22px;
+  height: 1px;
+
+  background: currentColor;
+  opacity: 0.4;
 }
 
-.ShopNow_text a {
-  font-family: inter;
-  display: inline-block;
-  padding: 10px 15px;
-  background: linear-gradient(white, #d44c0c 10%);
-  color: #fff;
+.product-promo_hero_content h1 {
+  max-width: 570px;
+  margin: 0;
+
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(40px, 5vw, 62px);
+  line-height: 1.06;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+
+  color: #171717;
+}
+
+.product-promo_hero_content h1 span {
+  color: #d44c0c;
+}
+
+.product-promo_hero_content p {
+  max-width: 500px;
+  margin: 22px 0 0;
+
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+
+  color: #707070;
+}
+
+/* Hero CTA */
+
+.product-promo_hero_button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+
+  margin-top: 30px;
+  padding: 14px 21px;
+
+  border: 1px solid #d44c0c;
+  border-radius: 999px;
+
+  background: #d44c0c;
+  color: #ffffff;
+
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 750;
+
   text-decoration: none;
-  border-radius: 10px;
+
+  box-shadow: 0 12px 35px rgba(212, 76, 12, 0.24);
+
+  transition:
+    transform 250ms ease,
+    background 250ms ease,
+    box-shadow 250ms ease;
 }
 
-.ShopNow_image {
-  width: 100%;
-  height: auto;
-  border-radius: 10px;
+.product-promo_hero_button:hover {
+  background: #e35a18;
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px rgba(212, 76, 12, 0.32);
 }
 
-.promo__image {
-  width: 100%;
-  aspect-ratio: 9 / 16;
-  object-fit: cover;
-  border-radius: 10px;
-  display: block; 
+/* ==========================================================================
+   Hero Visual
+   ========================================================================== */
+
+.product-promo_hero_visual {
+  position: relative;
+  min-height: 390px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
 }
 
+.product-promo_hero_glow {
+  position: absolute;
 
-.product-promo h2 {
-  font-size: 1.5rem;
-  font-family: poppins;
-  color: #333;
+  width: 330px;
+  height: 330px;
+
+  border-radius: 50%;
+
+  background: rgba(212, 76, 12, 0.08);
+
+  filter: blur(30px);
+
+  pointer-events: none;
 }
 
-.product-promo p {
-  font-size: 1rem;
-  font-family: inter;
-  color: #666;
+.product-promo_hero_ring {
+  position: absolute;
+
+  border: 1px dashed rgba(212, 76, 12, 0.13);
+
+  border-radius: 50%;
+
+  pointer-events: none;
 }
+
+.product-promo_hero_ring_one {
+  width: 370px;
+  height: 370px;
+
+  transform: rotate(25deg);
+}
+
+.product-promo_hero_ring_two {
+  width: 290px;
+  height: 290px;
+
+  transform: rotate(-30deg);
+
+  opacity: 0.6;
+}
+
+.product-promo_hero_image {
+  position: relative;
+  z-index: 2;
+
+  display: block;
+
+  width: 88%;
+  max-width: 470px;
+  height: 390px;
+
+  object-fit: contain;
+  object-position: center;
+
+  filter: drop-shadow(0 25px 35px rgba(0, 0, 0, 0.13));
+
+  transition:
+    transform 700ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    filter 500ms ease;
+}
+
+.product-promo_hero:hover .product-promo_hero_image {
+  transform: scale(1.035) translateY(-5px);
+  filter: drop-shadow(0 32px 45px rgba(0, 0, 0, 0.16));
+}
+
+/* Floating badge */
+
+.product-promo_hero_badge {
+  position: absolute;
+  z-index: 4;
+
+  right: 5%;
+  bottom: 5%;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 10px 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 999px;
+
+  background: rgba(255, 255, 255, 0.78);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+
+  color: #555555;
+}
+
+.product-promo_badge_dot {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: #d44c0c;
+
+  box-shadow:
+    0 0 0 4px rgba(212, 76, 12, 0.1),
+    0 0 14px rgba(212, 76, 12, 0.35);
+}
+
+/* ==========================================================================
+   Section Introduction
+   ========================================================================== */
+
+.product-promo_intro {
+  width: min(100%, 760px);
+
+  margin: 110px auto 55px;
+  padding: 0 24px;
+
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.product-promo_intro h2 {
+  margin: 0;
+
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+
+  color: #181818;
+}
+
+.product-promo_intro h2 span {
+  color: #d44c0c;
+}
+
+.product-promo_intro > p {
+  max-width: 610px;
+
+  margin: 18px auto 0;
+
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  line-height: 1.75;
+
+  color: #777777;
+}
+
+/* ==========================================================================
+   Product Grid
+   ========================================================================== */
 
 .product-promo__items {
+  width: min(100%, 1180px);
+
+  margin: 0 auto;
+
+  padding: 0 24px;
+
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-  padding: 20px;
-  margin-top: 25px;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 24px;
+
+  box-sizing: border-box;
 }
 
-.product-promo__items img {
+/* ==========================================================================
+   Product Card
+   ========================================================================== */
+
+.product-promo__card {
+  position: relative;
+
   width: 100%;
-  height: auto;
-  border-radius: 10px;
+  min-width: 0;
+
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+  border: 1px solid rgba(20, 20, 20, 0.07);
+  border-radius: 28px;
+
+  background: linear-gradient(145deg, #ffffff 0%, #fafafa 100%);
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.035),
+    0 25px 60px rgba(0, 0, 0, 0.035);
+
+  transition:
+    transform 350ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 350ms ease,
+    border-color 350ms ease;
 }
+
+.product-promo__card:hover {
+  transform: translateY(-7px);
+
+  border-color: rgba(212, 76, 12, 0.14);
+
+  box-shadow:
+    0 18px 45px rgba(0, 0, 0, 0.07),
+    0 30px 75px rgba(212, 76, 12, 0.06);
+}
+
+/* ==========================================================================
+   Product Image
+   ========================================================================== */
+
+.product-promo__image_wrapper {
+  position: relative;
+
+  width: 100%;
+  height: 300px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(circle at center, rgba(212, 76, 12, 0.07), transparent 60%),
+    linear-gradient(135deg, #f7f7f7, #eeeeee);
+
+  box-sizing: border-box;
+}
+
+.product-promo__image_wrapper::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.3),
+    transparent 45%
+  );
+
+  pointer-events: none;
+}
+
+.product-promo__image_glow {
+  position: absolute;
+
+  width: 180px;
+  height: 180px;
+
+  border-radius: 50%;
+
+  background: rgba(212, 76, 12, 0.08);
+
+  filter: blur(35px);
+
+  pointer-events: none;
+}
+
+.product-promo__image {
+  position: relative;
+  z-index: 2;
+
+  display: block;
+
+  width: 88%;
+  height: 88%;
+
+  max-width: 100%;
+  max-height: 100%;
+
+  object-fit: contain;
+  object-position: center;
+
+  filter: drop-shadow(0 18px 22px rgba(0, 0, 0, 0.1));
+
+  transition:
+    transform 600ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    filter 500ms ease;
+}
+
+.product-promo__card:hover .product-promo__image {
+  transform: scale(1.06) translateY(-4px);
+
+  filter: drop-shadow(0 25px 30px rgba(0, 0, 0, 0.14));
+}
+
+/* Number indicator */
+
+.product-promo__number {
+  position: absolute;
+  z-index: 3;
+
+  top: 18px;
+  right: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 34px;
+  height: 34px;
+
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.75);
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+
+  color: #d44c0c;
+}
+
+/* ==========================================================================
+   Product Card Content
+   ========================================================================== */
+
+.product-promo__card_content {
+  flex: 1;
+
+  padding: 30px 30px 32px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  box-sizing: border-box;
+}
+
+.product-promo__category {
+  margin-bottom: 10px;
+
+  font-family: "Inter", sans-serif;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.17em;
+
+  color: #d44c0c;
+}
+
+.product-promo__card h3 {
+  max-width: 430px;
+
+  margin: 0;
+
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(23px, 2.4vw, 30px);
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+
+  color: #181818;
+}
+
+.product-promo__card p {
+  max-width: 500px;
+
+  margin: 14px 0 0;
+
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  line-height: 1.75;
+
+  color: #747474;
+}
+
+/* ==========================================================================
+   Product CTA
+   ========================================================================== */
 
 .product-promo__link {
-  font-family: inter;
-  display: inline-block;
-  margin-top: 10px;
-  padding: 10px 15px;
-  background: linear-gradient(white, #d44c0c 10%);
-  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  margin-top: 22px;
+
+  padding: 11px 17px;
+
+  border: 1px solid rgba(212, 76, 12, 0.13);
+  border-radius: 999px;
+
+  background: rgba(212, 76, 12, 0.06);
+
+  color: #d44c0c;
+
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 750;
+
   text-decoration: none;
-  border-radius: 10px;
+
+  transition:
+    color 250ms ease,
+    background 250ms ease,
+    border-color 250ms ease,
+    transform 250ms ease,
+    box-shadow 250ms ease;
 }
 
+.product-promo__link:hover {
+  color: #ffffff;
+
+  background: #d44c0c;
+
+  border-color: #d44c0c;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 10px 25px rgba(212, 76, 12, 0.2);
+}
+
+.product-promo_arrow {
+  font-size: 17px;
+  line-height: 1;
+
+  transition: transform 250ms ease;
+}
+
+.product-promo__link:hover .product-promo_arrow,
+.product-promo_hero_button:hover .product-promo_arrow {
+  transform: translateX(4px);
+}
+
+/* Disclaimer */
+
+.product-promo__disclaimer {
+  margin-top: 13px;
+
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  line-height: 1.5;
+
+  color: #999999;
+}
+
+/* ==========================================================================
+   Focus States
+   ========================================================================== */
+
+.product-promo__link:focus-visible,
+.product-promo_hero_button:focus-visible {
+  outline: 3px solid rgba(212, 76, 12, 0.22);
+  outline-offset: 4px;
+}
+
+/* ==========================================================================
+   Tablet
+   ========================================================================== */
+
+@media (max-width: 950px) {
+  .product-promo_hero {
+    min-height: 500px;
+
+    padding: 55px 45px;
+
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(300px, 0.85fr);
+
+    gap: 20px;
+  }
+
+  .product-promo_hero_content h1 {
+    font-size: clamp(36px, 5vw, 50px);
+  }
+
+  .product-promo_hero_visual {
+    min-height: 340px;
+  }
+
+  .product-promo_hero_image {
+    height: 340px;
+  }
+
+  .product-promo_hero_ring_one {
+    width: 310px;
+    height: 310px;
+  }
+
+  .product-promo_hero_ring_two {
+    width: 245px;
+    height: 245px;
+  }
+
+  .product-promo__image_wrapper {
+    height: 270px;
+  }
+
+  .product-promo__card_content {
+    padding: 26px;
+  }
+}
+
+/* ==========================================================================
+   Mobile
+   ========================================================================== */
+
 @media (max-width: 768px) {
-  .ShopNow_image {
-    width: 60%;
-    height: auto;
-  }
-
-  .ShopNow_text h1 {
-    font-size: 1.5rem;
-  }
-
-  .ShopNow_text p {
-    font-size: 1rem;
-  }
-
   .product-promo {
-    padding: 15px;
-    overflow-y: hidden;
+    padding-bottom: 75px;
   }
+
+  /* Hero */
+
+  .product-promo_hero {
+    width: calc(100% - 32px);
+
+    min-height: auto;
+
+    margin-top: 45px;
+
+    padding: 42px 24px 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+
+    border-radius: 26px;
+  }
+
+  .product-promo_hero_content {
+    width: 100%;
+    max-width: none;
+
+    text-align: center;
+  }
+
+  .product-promo_kicker {
+    margin-bottom: 14px;
+  }
+
+  .product-promo_hero_content h1 {
+    font-size: clamp(32px, 9vw, 43px);
+    line-height: 1.08;
+  }
+
+  .product-promo_hero_content p {
+    margin: 17px auto 0;
+
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .product-promo_hero_button {
+    margin-top: 24px;
+  }
+
+  /* Hero visual */
+
+  .product-promo_hero_visual {
+    width: 100%;
+    min-height: 300px;
+
+    margin-top: 5px;
+  }
+
+  .product-promo_hero_glow {
+    width: 260px;
+    height: 260px;
+  }
+
+  .product-promo_hero_ring_one {
+    width: 280px;
+    height: 280px;
+  }
+
+  .product-promo_hero_ring_two {
+    width: 220px;
+    height: 220px;
+  }
+
+  .product-promo_hero_image {
+    width: 100%;
+    height: 300px;
+  }
+
+  .product-promo_hero_badge {
+    right: 0;
+    bottom: 3%;
+
+    font-size: 9px;
+  }
+
+  /* Intro */
+
+  .product-promo_intro {
+    margin: 75px auto 38px;
+
+    padding: 0 20px;
+  }
+
+  .product-promo_intro h2 {
+    font-size: clamp(28px, 8vw, 38px);
+  }
+
+  .product-promo_intro > p {
+    margin-top: 15px;
+
+    font-size: 14px;
+  }
+
+  /* Grid */
+
   .product-promo__items {
-    grid-template-columns: repeat(1, 1fr);
-    overflow-y: hidden;
+    width: 100%;
+
+    grid-template-columns: 1fr;
+
+    gap: 18px;
+
+    padding: 0 16px;
   }
-  .product-promo__items img {
-    max-width: 100%;
-    height: auto;
+
+  /* Cards */
+
+  .product-promo__card {
+    border-radius: 24px;
+  }
+
+  .product-promo__image_wrapper {
+    height: 270px;
+  }
+
+  .product-promo__card_content {
+    padding: 27px 23px 29px;
+  }
+
+  .product-promo__card h3 {
+    font-size: 25px;
+  }
+
+  .product-promo__card p {
+    font-size: 14px;
+  }
+
+  .product-promo__link {
+    margin-top: 20px;
+  }
+}
+
+/* ==========================================================================
+   Small Mobile
+   ========================================================================== */
+
+@media (max-width: 420px) {
+  .product-promo_hero {
+    width: calc(100% - 24px);
+
+    margin-top: 32px;
+
+    padding: 35px 20px 15px;
+  }
+
+  .product-promo_hero_content h1 {
+    font-size: 31px;
+  }
+
+  .product-promo_hero_visual {
+    min-height: 270px;
+  }
+
+  .product-promo_hero_image {
+    height: 270px;
+  }
+
+  .product-promo_hero_ring_one {
+    width: 245px;
+    height: 245px;
+  }
+
+  .product-promo_hero_ring_two {
+    width: 195px;
+    height: 195px;
+  }
+
+  .product-promo_hero_badge {
+    right: -4px;
+    bottom: 0;
+  }
+
+  .product-promo_intro {
+    margin-top: 65px;
+  }
+
+  .product-promo__items {
+    padding: 0 13px;
+  }
+
+  .product-promo__image_wrapper {
+    height: 240px;
+  }
+
+  .product-promo__card_content {
+    padding: 24px 20px 26px;
+  }
+
+  .product-promo__card h3 {
+    font-size: 23px;
+  }
+}
+
+/* ==========================================================================
+   Reduced Motion
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .product-promo_hero_image,
+  .product-promo__image,
+  .product-promo__card,
+  .product-promo__link,
+  .product-promo_hero_button,
+  .product-promo_arrow {
+    transition: none;
+  }
+
+  .product-promo__card:hover {
+    transform: none;
+  }
+
+  .product-promo__card:hover .product-promo__image,
+  .product-promo_hero:hover .product-promo_hero_image {
+    transform: none;
   }
 }

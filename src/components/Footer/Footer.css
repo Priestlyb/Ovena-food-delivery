@@ -1,295 +1,1039 @@
+/* ==========================================================================
+   Ovena Footer
+   ========================================================================== */
+
 .Footer {
   position: relative;
-  isolation: isolate;
-  overflow: hidden;
-
   width: 100%;
+  padding: 105px clamp(16px, 5vw, 80px) 25px;
+  overflow: hidden;
+  isolation: isolate;
   box-sizing: border-box;
 
-  padding: 80px clamp(20px, 5vw, 80px) 25px;
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(212, 76, 12, 0.12),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 85% 80%,
+      rgba(212, 76, 12, 0.08),
+      transparent 25%
+    ),
+    #171717;
 
-  background-color: #1d1d1d;
-  color: #f0f0f0;
-
-  text-align: center;
+  color: #ffffff;
 }
 
-/* Decorative white curve */
-.Footer::after {
+/* ==========================================================================
+   Top Decorative Curve
+   ========================================================================== */
+
+.Footer::before {
   content: "";
 
   position: absolute;
-  z-index: -1;
-
-  top: -65px;
+  top: -75px;
   left: -10%;
+
   width: 120%;
   height: 120px;
 
-  background-color: #ffffff;
-
   border-radius: 0 0 50% 50%;
+
+  background: #ffffff;
+
+  pointer-events: none;
+  z-index: 3;
 }
 
-/* Logo */
-.Footer__logo {
+/* ==========================================================================
+   Ambient Glow
+   ========================================================================== */
+
+.Footer__glow {
+  position: absolute;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  filter: blur(60px);
+
+  z-index: -1;
+}
+
+.Footer__glow_one {
+  width: 360px;
+  height: 360px;
+
+  top: 20%;
+  left: -200px;
+
+  background: rgba(212, 76, 12, 0.12);
+}
+
+.Footer__glow_two {
+  width: 300px;
+  height: 300px;
+
+  right: -160px;
+  bottom: 5%;
+
+  background: rgba(212, 76, 12, 0.09);
+}
+
+/* ==========================================================================
+   Background Grid
+   ========================================================================== */
+
+.Footer__grid {
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+
+  background-size: 55px 55px;
+
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    black 25%,
+    black 75%,
+    transparent
+  );
+
+  opacity: 0.65;
+
+  pointer-events: none;
+
+  z-index: -1;
+}
+
+/* ==========================================================================
+   Brand
+   ========================================================================== */
+
+.Footer__brand {
+  position: relative;
+  z-index: 2;
+
+  width: min(100%, 1100px);
+
+  margin: 0 auto 70px;
+
   display: flex;
-  justify-content: center;
   align-items: center;
 
-  margin-bottom: 40px;
+  gap: 18px;
+
+  box-sizing: border-box;
+}
+
+.Footer__logo {
+  width: 62px;
+  height: 62px;
+
+  flex: 0 0 62px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  border-radius: 18px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.11),
+    rgba(255, 255, 255, 0.035)
+  );
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 15px 35px rgba(0, 0, 0, 0.2);
 }
 
 .Footer__logo img {
   display: block;
-  width: 55px;
-  height: auto;
+
+  width: 39px;
+  height: 39px;
+
+  object-fit: contain;
 }
 
-/* Main footer content */
+.Footer__brand_text {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+}
+
+.Footer__brand_text > span {
+  font-family: "Poppins", sans-serif;
+
+  font-size: 19px;
+  line-height: 1;
+
+  font-weight: 750;
+
+  letter-spacing: 0.08em;
+
+  color: #ffffff;
+}
+
+.Footer__brand_text p {
+  max-width: 330px;
+
+  margin: 7px 0 0;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 12px;
+  line-height: 1.5;
+
+  color: #777777;
+}
+
+/* ==========================================================================
+   Main Content
+   ========================================================================== */
+
 .Footer__content {
-  width: 100%;
-  max-width: 1100px;
+  position: relative;
+  z-index: 2;
+
+  width: min(100%, 1100px);
 
   margin: 0 auto;
 
+  padding-top: 45px;
+
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
 
-  gap: 50px;
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr)
+    minmax(0, 1.35fr);
 
-  text-align: left;
+  gap: clamp(30px, 5vw, 60px);
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+  box-sizing: border-box;
 }
 
-/* Content columns */
+/* ==========================================================================
+   Content Columns
+   ========================================================================== */
+
 .content {
-  display: flex;
-  flex-direction: column;
-}
-
-.content h3 {
-  margin: 0 0 18px;
-
-  font-family: "Poppins", sans-serif;
-  font-size: 18px;
-  font-weight: 600;
-
-  color: #ffffff;
-}
-
-.content p {
-  margin: 0 0 10px;
-
-  font-family: "Inter", sans-serif;
-  font-size: 14px;
-  line-height: 1.6;
-
-  color: #bdbdbd;
-
-  cursor: pointer;
-  transition: color 0.25s ease;
-}
-
-.content p:hover {
-  color: #ffffff;
-}
-
-/* App store buttons */
-.content_link {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
 
-  gap: 12px;
+  min-width: 0;
 }
 
-.footer-link {
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
+.content__eyebrow {
+  margin-bottom: 12px;
 
-  width: fit-content;
-  min-width: 170px;
+  font-family: "Inter", sans-serif;
 
-  box-sizing: border-box;
+  font-size: 9px;
+  font-weight: 800;
 
-  padding: 10px 14px;
+  letter-spacing: 0.18em;
 
-  gap: 10px;
+  color: #d44c0c;
+}
 
-  color: #1d1d1d;
-  background-color: #f0f0f0;
-
-  border-radius: 10px;
+.content h3 {
+  margin: 0 0 20px;
 
   font-family: "Poppins", sans-serif;
+
+  font-size: 18px;
+  line-height: 1.25;
+
+  font-weight: 650;
+
+  color: #ffffff;
+}
+
+.content > a:not(.footer-link) {
+  width: fit-content;
+  max-width: 100%;
+
+  margin-bottom: 11px;
+
+  font-family: "Inter", sans-serif;
+
   font-size: 13px;
-  font-weight: 500;
+  line-height: 1.5;
+
+  color: #858585;
 
   text-decoration: none;
 
   transition:
-    transform 0.25s ease,
-    background-color 0.25s ease;
+    color 250ms ease,
+    transform 250ms ease;
+}
+
+.content > a:not(.footer-link):hover {
+  color: #ffffff;
+
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   App Store Links
+   ========================================================================== */
+
+.content_link {
+  gap: 11px;
+
+  width: 100%;
+}
+
+.content_link h3 {
+  margin-bottom: 7px;
+}
+
+.footer-link {
+  position: relative;
+
+  width: 205px;
+  max-width: 100%;
+
+  min-height: 58px;
+
+  flex: 0 0 auto;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 9px 13px;
+
+  box-sizing: border-box;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  border-radius: 14px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.09),
+    rgba(255, 255, 255, 0.035)
+  );
+
+  color: #ffffff;
+
+  text-decoration: none;
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    0 10px 25px rgba(0, 0, 0, 0.12);
+
+  transition:
+    transform 300ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    background 300ms ease,
+    border-color 300ms ease,
+    box-shadow 300ms ease;
 }
 
 .footer-link:hover {
-  transform: translateY(-2px);
-  background-color: #ffffff;
+  transform: translateY(-3px);
+
+  border-color: rgba(212, 76, 12, 0.35);
+
+  background: linear-gradient(
+    145deg,
+    rgba(212, 76, 12, 0.15),
+    rgba(255, 255, 255, 0.04)
+  );
+
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.2),
+    0 8px 25px rgba(212, 76, 12, 0.08);
 }
 
 .store-logo {
-  width: 28px;
-  height: 28px;
+  width: 31px;
+  height: 31px;
+
+  flex: 0 0 31px;
 
   object-fit: contain;
-
-  flex-shrink: 0;
 }
 
-/* Copyright */
-.Footer__rights {
-  width: 100%;
-  max-width: 1100px;
+.footer-link span {
+  display: flex;
+  flex-direction: column;
 
-  margin: 50px auto 0;
-  padding-top: 20px;
+  gap: 2px;
 
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  min-width: 0;
 
   font-family: "Inter", sans-serif;
-  font-size: 13px;
 
-  color: #777;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.15;
+
+  color: #ffffff;
+}
+
+.footer-link span small {
+  font-size: 7px;
+  font-weight: 600;
+
+  letter-spacing: 0.08em;
+
+  color: #777777;
+}
+
+.footer-link strong {
+  margin-left: auto;
+
+  flex: 0 0 auto;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 16px;
+  font-weight: 400;
+
+  color: #d44c0c;
+
+  transition: transform 250ms ease;
+}
+
+.footer-link:hover strong {
+  transform: translateX(3px);
+}
+
+/* ==========================================================================
+   Bottom Bar
+   ========================================================================== */
+
+.Footer__bottom {
+  position: relative;
+  z-index: 2;
+
+  width: min(100%, 1100px);
+
+  margin: 65px auto 0;
+
+  padding-top: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+
+  box-sizing: border-box;
+}
+
+.Footer__rights {
+  font-family: "Inter", sans-serif;
+
+  font-size: 11px;
+
+  color: #5f5f5f;
 }
 
 .Footer__rights p {
   margin: 0;
 }
 
-/* =========================
-   TABLET
-========================= */
+.Footer__status {
+  display: inline-flex;
+  align-items: center;
 
-@media (max-width: 768px) {
+  gap: 7px;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  color: #686868;
+}
+
+.Footer__status_dot {
+  width: 6px;
+  height: 6px;
+
+  flex: 0 0 6px;
+
+  border-radius: 50%;
+
+  background: #d44c0c;
+
+  box-shadow:
+    0 0 0 4px rgba(212, 76, 12, 0.09),
+    0 0 14px rgba(212, 76, 12, 0.35);
+}
+
+/* ==========================================================================
+   Tablet
+   ========================================================================== */
+
+@media (max-width: 850px) {
   .Footer {
-    padding: 70px 25px 25px;
+    padding: 90px clamp(20px, 5vw, 30px) 25px;
   }
 
-  .Footer::after {
-    top: -50px;
-    height: 90px;
-  }
-
-  .Footer__logo {
-    margin-bottom: 35px;
+  .Footer__brand {
+    margin-bottom: 55px;
   }
 
   .Footer__content {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 40px 30px;
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(0, 1fr);
+
+    gap: 45px 35px;
   }
 
+  /* App section spans the full tablet row */
   .content_link {
     grid-column: 1 / -1;
 
+    display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-    align-items: center;
+
+    align-items: flex-start;
+
+    gap: 11px;
   }
 
-  .Footer__rights {
-    margin-top: 40px;
+  .content_link .content__eyebrow,
+  .content_link h3 {
+    width: 100%;
+  }
+
+  .content_link .footer-link {
+    flex: 0 0 205px;
   }
 }
 
-/* =========================
-   MOBILE
-========================= */
+/* ==========================================================================
+   Mobile
+   ========================================================================== */
 
-@media (max-width: 480px) {
+@media (max-width: 600px) {
   .Footer {
-    padding: 65px 20px 20px;
+    padding: 76px clamp(16px, 5vw, 24px) 20px;
   }
 
-  .Footer::after {
+  /* ------------------------------------------------------------------------
+     Decorative Curve
+     ------------------------------------------------------------------------ */
+
+  .Footer::before {
     top: -40px;
+
     left: -30%;
+
     width: 160%;
-    height: 75px;
+
+    height: 70px;
+  }
+
+  /* ------------------------------------------------------------------------
+     Ambient Effects
+     ------------------------------------------------------------------------ */
+
+  .Footer__glow_one {
+    width: 260px;
+    height: 260px;
+
+    left: -180px;
+  }
+
+  .Footer__glow_two {
+    width: 220px;
+    height: 220px;
+
+    right: -140px;
+  }
+
+  .Footer__grid {
+    background-size: 40px 40px;
+
+    opacity: 0.45;
+  }
+
+  /* ------------------------------------------------------------------------
+     Brand
+     ------------------------------------------------------------------------ */
+
+  .Footer__brand {
+    width: 100%;
+
+    margin-bottom: 42px;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+
+    gap: 15px;
   }
 
   .Footer__logo {
-    margin-bottom: 30px;
+    width: 58px;
+    height: 58px;
+
+    flex-basis: 58px;
+
+    border-radius: 16px;
   }
 
   .Footer__logo img {
-    width: 48px;
+    width: 36px;
+    height: 36px;
   }
 
+  .Footer__brand_text {
+    width: 100%;
+
+    align-items: center;
+
+    text-align: center;
+  }
+
+  .Footer__brand_text > span {
+    font-size: clamp(17px, 5vw, 19px);
+  }
+
+  .Footer__brand_text p {
+    width: min(100%, 300px);
+
+    margin-top: 8px;
+
+    font-size: 11px;
+
+    line-height: 1.55;
+  }
+
+  /* ------------------------------------------------------------------------
+     Main Content
+     ------------------------------------------------------------------------ */
+
   .Footer__content {
+    width: 100%;
+
+    padding-top: 32px;
+
     grid-template-columns: 1fr;
 
-    gap: 30px;
+    gap: 34px;
 
     text-align: center;
   }
 
   .content {
+    width: 100%;
+
     align-items: center;
+
+    text-align: center;
+  }
+
+  .content__eyebrow {
+    margin-bottom: 8px;
+
+    font-size: 8px;
   }
 
   .content h3 {
+    margin-bottom: 14px;
+
     font-size: 16px;
-    margin-bottom: 12px;
   }
 
-  .content p {
-    font-size: 13px;
+  .content > a:not(.footer-link) {
     margin-bottom: 8px;
+
+    font-size: 12px;
   }
+
+  .content > a:not(.footer-link):hover {
+    transform: translateY(-2px);
+  }
+
+  /* ------------------------------------------------------------------------
+     Get The App
+     ------------------------------------------------------------------------ */
 
   .content_link {
     grid-column: auto;
 
     width: 100%;
 
+    display: flex;
+
     flex-direction: column;
+
     align-items: center;
 
-    gap: 10px;
-  }
-
-  .footer-link {
-    width: 180px;
     justify-content: center;
+
+    gap: 9px;
+
+    text-align: center;
   }
 
-  .Footer__rights {
-    margin-top: 35px;
+  .content_link .content__eyebrow {
+    width: auto;
+
+    margin-bottom: 1px;
+  }
+
+  .content_link h3 {
+    width: 100%;
+
+    margin: 0 0 8px;
+
+    font-size: 16px;
+
+    line-height: 1.3;
+
+    text-align: center;
+  }
+
+  /*
+   * Keep each store button centered and prevent the tablet flex rule
+   * from forcing the buttons into a horizontal layout.
+   */
+
+  .content_link .footer-link {
+    width: min(100%, 240px);
+
+    max-width: 240px;
+
+    min-height: 58px;
+
+    flex: 0 0 auto;
+
+    margin: 0 auto;
+
+    padding: 9px 13px;
+
+    gap: 11px;
+
+    border-radius: 13px;
+  }
+
+  .content_link .store-logo {
+    width: 30px;
+    height: 30px;
+
+    flex-basis: 30px;
+  }
+
+  .content_link .footer-link span {
+    font-size: 12px;
+
+    text-align: left;
+  }
+
+  .content_link .footer-link span small {
+    font-size: 7px;
+  }
+
+  .content_link .footer-link strong {
+    font-size: 15px;
+  }
+
+  /* ------------------------------------------------------------------------
+     Bottom Bar
+     ------------------------------------------------------------------------ */
+
+  .Footer__bottom {
+    width: 100%;
+
+    margin-top: 42px;
+
     padding-top: 18px;
 
-    font-size: 11px;
-    line-height: 1.5;
-  }
-}
+    flex-direction: column;
 
-/* =========================
-   VERY SMALL PHONES
-========================= */
+    justify-content: center;
 
-@media (max-width: 360px) {
-  .Footer {
-    padding-left: 15px;
-    padding-right: 15px;
-  }
+    text-align: center;
 
-  .footer-link {
-    width: 170px;
-    padding: 9px 12px;
+    gap: 11px;
   }
 
   .Footer__rights {
     font-size: 10px;
+
+    line-height: 1.5;
+
+    text-align: center;
+  }
+
+  .Footer__status {
+    font-size: 9px;
+  }
+}
+
+/* ==========================================================================
+   Small Mobile
+   ========================================================================== */
+
+@media (max-width: 420px) {
+  .Footer {
+    padding: 70px 16px 18px;
+  }
+
+  .Footer::before {
+    top: -34px;
+
+    left: -35%;
+
+    width: 170%;
+
+    height: 62px;
+  }
+
+  .Footer__brand {
+    margin-bottom: 36px;
+  }
+
+  .Footer__content {
+    padding-top: 28px;
+
+    gap: 30px;
+  }
+
+  .content h3 {
+    font-size: 15px;
+  }
+
+  .content > a:not(.footer-link) {
+    font-size: 12px;
+  }
+
+  /* ------------------------------------------------------------------------
+     Get The App
+     ------------------------------------------------------------------------ */
+
+  .content_link {
+    gap: 8px;
+  }
+
+  .content_link h3 {
+    margin-bottom: 7px;
+
+    font-size: 15px;
+  }
+
+  .content_link .footer-link {
+    width: min(100%, 230px);
+
+    max-width: 230px;
+
+    min-height: 56px;
+
+    padding: 8px 11px;
+
+    gap: 10px;
+  }
+
+  .content_link .store-logo {
+    width: 28px;
+    height: 28px;
+
+    flex-basis: 28px;
+  }
+
+  .content_link .footer-link span {
+    font-size: 11px;
+  }
+
+  .content_link .footer-link span small {
+    font-size: 6px;
+  }
+
+  .content_link .footer-link strong {
+    font-size: 14px;
+  }
+
+  .Footer__bottom {
+    margin-top: 36px;
+  }
+}
+
+/* ==========================================================================
+   Very Small Phones
+   ========================================================================== */
+
+@media (max-width: 360px) {
+  .Footer {
+    padding: 64px 12px 16px;
+  }
+
+  .Footer::before {
+    top: -30px;
+
+    height: 56px;
+  }
+
+  .Footer__brand {
+    gap: 12px;
+
+    margin-bottom: 32px;
+  }
+
+  .Footer__logo {
+    width: 52px;
+    height: 52px;
+
+    flex-basis: 52px;
+
+    border-radius: 14px;
+  }
+
+  .Footer__logo img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .Footer__brand_text > span {
+    font-size: 16px;
+  }
+
+  .Footer__brand_text p {
+    max-width: 260px;
+
+    font-size: 10px;
+  }
+
+  .Footer__content {
+    padding-top: 25px;
+
+    gap: 27px;
+  }
+
+  .content__eyebrow {
+    font-size: 7px;
+  }
+
+  .content h3 {
+    margin-bottom: 12px;
+
+    font-size: 14px;
+  }
+
+  .content > a:not(.footer-link) {
+    font-size: 11px;
+  }
+
+  /* ------------------------------------------------------------------------
+     Get The App
+     ------------------------------------------------------------------------ */
+
+  .content_link {
+    gap: 7px;
+  }
+
+  .content_link h3 {
+    font-size: 14px;
+
+    margin-bottom: 6px;
+  }
+
+  .content_link .footer-link {
+    width: min(100%, 210px);
+
+    max-width: 210px;
+
+    min-height: 52px;
+
+    padding: 7px 10px;
+
+    gap: 9px;
+
+    border-radius: 12px;
+  }
+
+  .content_link .store-logo {
+    width: 26px;
+    height: 26px;
+
+    flex-basis: 26px;
+  }
+
+  .content_link .footer-link span {
+    font-size: 10px;
+  }
+
+  .content_link .footer-link span small {
+    font-size: 6px;
+  }
+
+  .content_link .footer-link strong {
+    font-size: 13px;
+  }
+
+  /* ------------------------------------------------------------------------
+     Bottom
+     ------------------------------------------------------------------------ */
+
+  .Footer__bottom {
+    margin-top: 32px;
+
+    padding-top: 15px;
+
+    gap: 9px;
+  }
+
+  .Footer__rights {
+    font-size: 9px;
+  }
+
+  .Footer__status {
+    font-size: 8px;
+  }
+}
+
+/* ==========================================================================
+   Reduced Motion
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .content > a,
+  .footer-link,
+  .footer-link strong {
+    transition: none;
+  }
+
+  .content > a:not(.footer-link):hover,
+  .footer-link:hover {
+    transform: none;
+  }
+
+  .footer-link:hover strong {
+    transform: none;
   }
 }
