@@ -1,7 +1,7 @@
 import React from "react";
 import "./JobPromo.css";
 
-import DeliveryManAds from "../../assets/DeliveryManAds.webp";
+import DeliveryManAds from "../../assets/DeliveryManAds.jpeg";
 import growBusiness from "../../assets/DeliciousFood.webp";
 
 function JobPromo() {
