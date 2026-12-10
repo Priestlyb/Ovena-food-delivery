@@ -14,44 +14,25 @@ function Footer() {
           Decorative Elements
           ================================================================ */}
 
-      <div
-        className="Footer__glow Footer__glow_one"
-        aria-hidden="true"
-      />
+      <div className="Footer__glow Footer__glow_one" aria-hidden="true" />
 
-      <div
-        className="Footer__glow Footer__glow_two"
-        aria-hidden="true"
-      />
+      <div className="Footer__glow Footer__glow_two" aria-hidden="true" />
 
-      <div
-        className="Footer__grid"
-        aria-hidden="true"
-      />
+      <div className="Footer__grid" aria-hidden="true" />
 
       {/* ================================================================
           Brand
           ================================================================ */}
 
-      <div
-        className="Footer__brand"
-        data-aos="fade-up"
-        data-aos-duration="800"
-      >
+      <div className="Footer__brand" data-aos="fade-up" data-aos-duration="800">
         <div className="Footer__logo">
-          <img
-            src={OvenaIcon}
-            alt="Ovena"
-          />
+          <img src={OvenaIcon} alt="Ovena" />
         </div>
 
         <div className="Footer__brand_text">
           <span>OVENA</span>
 
-          <p>
-            Food, groceries, and everyday essentials —
-            delivered.
-          </p>
+          <p>Food, groceries, and everyday essentials — delivered.</p>
         </div>
       </div>
 
@@ -67,23 +48,15 @@ function Footer() {
           data-aos-delay="100"
           data-aos-duration="800"
         >
-          <span className="content__eyebrow">
-            PARTNER WITH US
-          </span>
+          <span className="content__eyebrow">PARTNER WITH US</span>
 
           <h3>Let’s do it together</h3>
 
-          <a href="/">
-            Ovena Riders
-          </a>
+          <a href="/">Ovena Riders</a>
 
-          <a href="/">
-            Ovena for Partners
-          </a>
+          <a href="/">Ovena for Partners</a>
 
-          <a href="/">
-            Ovena Business
-          </a>
+          <a href="/">Ovena Business</a>
         </div>
 
         {/* Social */}
@@ -93,17 +66,15 @@ function Footer() {
           data-aos-delay="200"
           data-aos-duration="800"
         >
-          <span className="content__eyebrow">
-            CONNECT
-          </span>
+          <span className="content__eyebrow">CONNECT</span>
 
           <h3>Follow us</h3>
 
-          <a href="/">
+          <a href="/" aria-label="Visit Ovena on Instagram">
             Instagram
           </a>
 
-          <a href="/">
+          <a href="/" aria-label="Visit Ovena on Facebook">
             Facebook
           </a>
         </div>
@@ -115,9 +86,7 @@ function Footer() {
           data-aos-delay="300"
           data-aos-duration="800"
         >
-          <span className="content__eyebrow">
-            GET THE APP
-          </span>
+          <span className="content__eyebrow">GET THE APP</span>
 
           <h3>Ovena in your pocket</h3>
 
@@ -138,9 +107,7 @@ function Footer() {
               Google Play
             </span>
 
-            <strong aria-hidden="true">
-              →
-            </strong>
+            <strong aria-hidden="true">→</strong>
           </a>
 
           <a
@@ -160,34 +127,28 @@ function Footer() {
               App Store
             </span>
 
-            <strong aria-hidden="true">
-              →
-            </strong>
+            <strong aria-hidden="true">→</strong>
           </a>
         </div>
       </div>
 
       {/* ================================================================
-          Bottom
+          Bottom Bar
           ================================================================ */}
 
       <div className="Footer__bottom">
         <div className="Footer__rights">
-          <p>
-            &copy; {currentYear} Ovena Food Delivery.
-            All rights reserved.
-          </p>
+          <p>&copy; {currentYear} Ovena Food Delivery. All rights reserved.</p>
+
+          <a href="/privacy-policy" aria-label="Read Ovena's Privacy Policy">
+            Privacy Policy
+          </a>
         </div>
 
         <div className="Footer__status">
-          <span
-            className="Footer__status_dot"
-            aria-hidden="true"
-          />
+          <span className="Footer__status_dot" aria-hidden="true" />
 
-          <span>
-            Delivering happiness
-          </span>
+          <span>Delivering happiness</span>
         </div>
       </div>
     </footer>

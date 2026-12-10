@@ -54,13 +54,9 @@
 
 .Footer__glow {
   position: absolute;
-
   border-radius: 50%;
-
   pointer-events: none;
-
   filter: blur(60px);
-
   z-index: -1;
 }
 
@@ -107,9 +103,7 @@
   );
 
   opacity: 0.65;
-
   pointer-events: none;
-
   z-index: -1;
 }
 
@@ -127,7 +121,6 @@
 
   display: flex;
   align-items: center;
-
   gap: 18px;
 
   box-sizing: border-box;
@@ -144,7 +137,6 @@
   justify-content: center;
 
   border: 1px solid rgba(255, 255, 255, 0.12);
-
   border-radius: 18px;
 
   background: linear-gradient(
@@ -170,7 +162,6 @@
 .Footer__brand_text {
   display: flex;
   flex-direction: column;
-
   min-width: 0;
 }
 
@@ -179,9 +170,7 @@
 
   font-size: 19px;
   line-height: 1;
-
   font-weight: 750;
-
   letter-spacing: 0.08em;
 
   color: #ffffff;
@@ -211,7 +200,6 @@
   width: min(100%, 1100px);
 
   margin: 0 auto;
-
   padding-top: 45px;
 
   display: grid;
@@ -247,7 +235,6 @@
 
   font-size: 9px;
   font-weight: 800;
-
   letter-spacing: 0.18em;
 
   color: #d44c0c;
@@ -260,7 +247,6 @@
 
   font-size: 18px;
   line-height: 1.25;
-
   font-weight: 650;
 
   color: #ffffff;
@@ -288,7 +274,6 @@
 
 .content > a:not(.footer-link):hover {
   color: #ffffff;
-
   transform: translateX(4px);
 }
 
@@ -298,7 +283,6 @@
 
 .content_link {
   gap: 11px;
-
   width: 100%;
 }
 
@@ -311,14 +295,12 @@
 
   width: 205px;
   max-width: 100%;
-
   min-height: 58px;
 
   flex: 0 0 auto;
 
   display: flex;
   align-items: center;
-
   gap: 12px;
 
   padding: 9px 13px;
@@ -326,7 +308,6 @@
   box-sizing: border-box;
 
   border: 1px solid rgba(255, 255, 255, 0.1);
-
   border-radius: 14px;
 
   background: linear-gradient(
@@ -336,7 +317,6 @@
   );
 
   color: #ffffff;
-
   text-decoration: none;
 
   backdrop-filter: blur(12px);
@@ -381,7 +361,6 @@
 .footer-link span {
   display: flex;
   flex-direction: column;
-
   gap: 2px;
 
   min-width: 0;
@@ -398,7 +377,6 @@
 .footer-link span small {
   font-size: 7px;
   font-weight: 600;
-
   letter-spacing: 0.08em;
 
   color: #777777;
@@ -406,7 +384,6 @@
 
 .footer-link strong {
   margin-left: auto;
-
   flex: 0 0 auto;
 
   font-family: "Inter", sans-serif;
@@ -434,7 +411,6 @@
   width: min(100%, 1100px);
 
   margin: 65px auto 0;
-
   padding-top: 20px;
 
   display: flex;
@@ -448,10 +424,19 @@
   box-sizing: border-box;
 }
 
+/* Copyright and Privacy Policy */
+
 .Footer__rights {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 13px;
+
   font-family: "Inter", sans-serif;
 
   font-size: 11px;
+  line-height: 1.5;
 
   color: #5f5f5f;
 }
@@ -460,10 +445,67 @@
   margin: 0;
 }
 
-.Footer__status {
+/* Privacy Policy Link */
+
+.Footer__rights a {
+  position: relative;
+
   display: inline-flex;
   align-items: center;
 
+  font-family: "Inter", sans-serif;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  color: #858585;
+
+  text-decoration: none;
+
+  transition:
+    color 250ms ease,
+    transform 250ms ease;
+}
+
+/* Small Orange Separator */
+
+.Footer__rights a::before {
+  content: "";
+
+  width: 3px;
+  height: 3px;
+
+  margin-right: 13px;
+
+  flex: 0 0 3px;
+
+  border-radius: 50%;
+
+  background: #d44c0c;
+}
+
+/* Hover */
+
+.Footer__rights a:hover {
+  color: #d44c0c;
+  transform: translateY(-1px);
+}
+
+/* Keyboard Accessibility */
+
+.Footer__rights a:focus-visible {
+  outline: 2px solid #d44c0c;
+  outline-offset: 5px;
+  border-radius: 2px;
+}
+
+/* ==========================================================================
+   Delivery Status
+   ========================================================================== */
+
+.Footer__status {
+  display: inline-flex;
+  align-items: center;
   gap: 7px;
 
   font-family: "Inter", sans-serif;
@@ -511,6 +553,7 @@
   }
 
   /* App section spans the full tablet row */
+
   .content_link {
     grid-column: 1 / -1;
 
@@ -519,7 +562,6 @@
     flex-wrap: wrap;
 
     align-items: flex-start;
-
     gap: 11px;
   }
 
@@ -530,6 +572,10 @@
 
   .content_link .footer-link {
     flex: 0 0 205px;
+  }
+
+  .Footer__rights {
+    gap: 10px;
   }
 }
 
@@ -542,23 +588,17 @@
     padding: 76px clamp(16px, 5vw, 24px) 20px;
   }
 
-  /* ------------------------------------------------------------------------
-     Decorative Curve
-     ------------------------------------------------------------------------ */
+  /* Decorative Curve */
 
   .Footer::before {
     top: -40px;
-
     left: -30%;
 
     width: 160%;
-
     height: 70px;
   }
 
-  /* ------------------------------------------------------------------------
-     Ambient Effects
-     ------------------------------------------------------------------------ */
+  /* Ambient Effects */
 
   .Footer__glow_one {
     width: 260px;
@@ -576,13 +616,10 @@
 
   .Footer__grid {
     background-size: 40px 40px;
-
     opacity: 0.45;
   }
 
-  /* ------------------------------------------------------------------------
-     Brand
-     ------------------------------------------------------------------------ */
+  /* Brand */
 
   .Footer__brand {
     width: 100%;
@@ -590,11 +627,9 @@
     margin-bottom: 42px;
 
     flex-direction: column;
-
     align-items: center;
 
     text-align: center;
-
     gap: 15px;
   }
 
@@ -616,7 +651,6 @@
     width: 100%;
 
     align-items: center;
-
     text-align: center;
   }
 
@@ -630,13 +664,10 @@
     margin-top: 8px;
 
     font-size: 11px;
-
     line-height: 1.55;
   }
 
-  /* ------------------------------------------------------------------------
-     Main Content
-     ------------------------------------------------------------------------ */
+  /* Main Content */
 
   .Footer__content {
     width: 100%;
@@ -644,7 +675,6 @@
     padding-top: 32px;
 
     grid-template-columns: 1fr;
-
     gap: 34px;
 
     text-align: center;
@@ -654,25 +684,21 @@
     width: 100%;
 
     align-items: center;
-
     text-align: center;
   }
 
   .content__eyebrow {
     margin-bottom: 8px;
-
     font-size: 8px;
   }
 
   .content h3 {
     margin-bottom: 14px;
-
     font-size: 16px;
   }
 
   .content > a:not(.footer-link) {
     margin-bottom: 8px;
-
     font-size: 12px;
   }
 
@@ -680,9 +706,7 @@
     transform: translateY(-2px);
   }
 
-  /* ------------------------------------------------------------------------
-     Get The App
-     ------------------------------------------------------------------------ */
+  /* Get The App */
 
   .content_link {
     grid-column: auto;
@@ -690,21 +714,17 @@
     width: 100%;
 
     display: flex;
-
     flex-direction: column;
 
     align-items: center;
-
     justify-content: center;
 
     gap: 9px;
-
     text-align: center;
   }
 
   .content_link .content__eyebrow {
     width: auto;
-
     margin-bottom: 1px;
   }
 
@@ -714,20 +734,15 @@
     margin: 0 0 8px;
 
     font-size: 16px;
-
     line-height: 1.3;
 
     text-align: center;
   }
 
-  /*
-   * Keep each store button centered and prevent the tablet flex rule
-   * from forcing the buttons into a horizontal layout.
-   */
+  /* Store Buttons */
 
   .content_link .footer-link {
     width: min(100%, 240px);
-
     max-width: 240px;
 
     min-height: 58px;
@@ -735,7 +750,6 @@
     flex: 0 0 auto;
 
     margin: 0 auto;
-
     padding: 9px 13px;
 
     gap: 11px;
@@ -752,7 +766,6 @@
 
   .content_link .footer-link span {
     font-size: 12px;
-
     text-align: left;
   }
 
@@ -764,32 +777,37 @@
     font-size: 15px;
   }
 
-  /* ------------------------------------------------------------------------
-     Bottom Bar
-     ------------------------------------------------------------------------ */
+  /* Bottom Bar */
 
   .Footer__bottom {
     width: 100%;
 
     margin-top: 42px;
-
     padding-top: 18px;
 
     flex-direction: column;
-
     justify-content: center;
 
     text-align: center;
-
-    gap: 11px;
+    gap: 13px;
   }
 
   .Footer__rights {
-    font-size: 10px;
+    justify-content: center;
 
+    font-size: 10px;
     line-height: 1.5;
 
     text-align: center;
+    gap: 8px;
+  }
+
+  .Footer__rights a {
+    font-size: 10px;
+  }
+
+  .Footer__rights a::before {
+    margin-right: 8px;
   }
 
   .Footer__status {
@@ -808,11 +826,9 @@
 
   .Footer::before {
     top: -34px;
-
     left: -35%;
 
     width: 170%;
-
     height: 62px;
   }
 
@@ -822,7 +838,6 @@
 
   .Footer__content {
     padding-top: 28px;
-
     gap: 30px;
   }
 
@@ -834,9 +849,7 @@
     font-size: 12px;
   }
 
-  /* ------------------------------------------------------------------------
-     Get The App
-     ------------------------------------------------------------------------ */
+  /* Get The App */
 
   .content_link {
     gap: 8px;
@@ -844,19 +857,16 @@
 
   .content_link h3 {
     margin-bottom: 7px;
-
     font-size: 15px;
   }
 
   .content_link .footer-link {
     width: min(100%, 230px);
-
     max-width: 230px;
 
     min-height: 56px;
 
     padding: 8px 11px;
-
     gap: 10px;
   }
 
@@ -895,13 +905,11 @@
 
   .Footer::before {
     top: -30px;
-
     height: 56px;
   }
 
   .Footer__brand {
     gap: 12px;
-
     margin-bottom: 32px;
   }
 
@@ -925,13 +933,11 @@
 
   .Footer__brand_text p {
     max-width: 260px;
-
     font-size: 10px;
   }
 
   .Footer__content {
     padding-top: 25px;
-
     gap: 27px;
   }
 
@@ -941,7 +947,6 @@
 
   .content h3 {
     margin-bottom: 12px;
-
     font-size: 14px;
   }
 
@@ -949,9 +954,7 @@
     font-size: 11px;
   }
 
-  /* ------------------------------------------------------------------------
-     Get The App
-     ------------------------------------------------------------------------ */
+  /* Get The App */
 
   .content_link {
     gap: 7px;
@@ -959,19 +962,16 @@
 
   .content_link h3 {
     font-size: 14px;
-
     margin-bottom: 6px;
   }
 
   .content_link .footer-link {
     width: min(100%, 210px);
-
     max-width: 210px;
 
     min-height: 52px;
 
     padding: 7px 10px;
-
     gap: 9px;
 
     border-radius: 12px;
@@ -996,20 +996,25 @@
     font-size: 13px;
   }
 
-  /* ------------------------------------------------------------------------
-     Bottom
-     ------------------------------------------------------------------------ */
+  /* Bottom Bar */
 
   .Footer__bottom {
     margin-top: 32px;
-
     padding-top: 15px;
-
     gap: 9px;
   }
 
   .Footer__rights {
     font-size: 9px;
+    gap: 7px;
+  }
+
+  .Footer__rights a {
+    font-size: 9px;
+  }
+
+  .Footer__rights a::before {
+    margin-right: 7px;
   }
 
   .Footer__status {
@@ -1024,12 +1029,14 @@
 @media (prefers-reduced-motion: reduce) {
   .content > a,
   .footer-link,
-  .footer-link strong {
+  .footer-link strong,
+  .Footer__rights a {
     transition: none;
   }
 
   .content > a:not(.footer-link):hover,
-  .footer-link:hover {
+  .footer-link:hover,
+  .Footer__rights a:hover {
     transform: none;
   }
 

@@ -6,6 +6,9 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [showNavbar, setShowNavbar] = useState(false);
 
+  // Detect whether the current page is the Privacy Policy page.
+  const isPrivacyPolicy = window.location.pathname === "/privacy-policy";
+
   const toggleMenu = () => {
     setIsOpen((prev) => !prev);
   };
@@ -33,11 +36,13 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`navbar ${showNavbar ? "visible" : "hidden"}`}
+      className={`navbar ${
+        showNavbar || isPrivacyPolicy ? "visible" : "hidden"
+      }`}
       aria-label="Main navigation"
     >
       <a href="/" className="navbar-brand" onClick={closeMenu}>
-        <img src={logo} alt="Logo" />
+        <img src={logo} alt="Ovena Logo" />
       </a>
 
       <button
