@@ -79,6 +79,22 @@ function Footer() {
           </a>
         </div>
 
+        {/* Legal  */}
+        <div
+          className="content"
+          data-aos="fade-up"
+          data-aos-delay="200"
+          data-aos-duration="800"
+        >
+          <span className="content__eyebrow">LEGAL</span>
+
+          <h3>Your privacy matters</h3>
+
+          <a href="/privacy-policy" aria-label="Visit Ovena on Instagram">
+            Privacy Policy
+          </a>
+        </div>
+
         {/* App Downloads */}
         <div
           className="content content_link"
